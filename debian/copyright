@@ -1,10 +1,6 @@
 This package was debianized by Anthony Fok <foka@debian.org> on Mon, 07 Apr
-2003 04:11:31 +0800.  The current package maintainers are Ming Hua
-<minghua-guest@users.alioth.debian.org> and Osamu Aoki <osamu@debian.org>.
-
-The upstream release was downloaded from:
-    http://downloads.sourceforge.net/scim/scim-tables-0.5.7.tar.gz
-on 17 Nov 2006.
+2003 04:11:31 +0800.  The current package maintainers are Tz-Huan Huang
+<tzhuan@gmail.com> and Rolf Leggewie <foss@rolf.leggewie.biz>.
 
 Upstream Home Page:  http://www.scim-im.org/
 
