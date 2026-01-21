@@ -6,8 +6,8 @@ Uploaders: Toni Mueller <toni@debian.org>, Rolf Leggewie <foss@rolf.leggewie.biz
 Build-Depends: dpkg-dev (>= 1.13.19), debhelper (>=9), pkg-config,
  autotools-dev, gettext, intltool, libtool, libscim-dev (>= 1.4.14), sharutils
 Standards-Version: 4.1.4
-Vcs-Browser: https://github.com/leggewie-DM/scim-tables
-Vcs-Git: https://github.com/leggewie-DM/scim-tables.git
+Vcs-Browser: https://salsa.debian.org/debian/scim-tables
+Vcs-Git: https://salsa.debian.org/debian/scim-tables.git
 Homepage: https://github.com/scim-im/scim-tables
 
 Package: scim-modules-table
