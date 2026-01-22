@@ -5,7 +5,7 @@ scim-tables (0.5.14-2.2) UNRELEASED; urgency=medium
   * d/watch:
      - Version=5
      - Point to Github
-  * Maintain package in Debian team on Salsa
+  * Maintain package in input-method team on Salsa
     Closes: #1125198
   * debhelper-compat=13
   * Install *all* tables and icons
