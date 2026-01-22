@@ -10,6 +10,7 @@ scim-tables (0.5.14-2.2) UNRELEASED; urgency=medium
   * debhelper-compat=13
   * Install *all* tables and icons
   * Do not install *.a and *.la
+  * d/copyright: DEP5
 
  -- Andreas Tille <tille@debian.org>  Wed, 21 Jan 2026 14:09:21 +0100
 

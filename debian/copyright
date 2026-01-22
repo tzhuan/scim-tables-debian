@@ -1,21 +1,11 @@
-This package was debianized by Anthony Fok <foka@debian.org> on Mon, 07 Apr
-2003 04:11:31 +0800.  The current package maintainers are Tz-Huan Huang
-<tzhuan@gmail.com> and Rolf Leggewie <foss@rolf.leggewie.biz>.
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: scim-tables
+Source: https://github.com/scim-im/scim-tables
 
-Upstream Home Page:  http://www.scim-im.org/
-
-Upstream Authors:
-
-    The main upstream author is James Su, and there are many parts, especially
-    various input method tables contributed by other people.  They are listed
-    below with the name of the input tables (the directory in the source
-    package where the tables are placed is noted in parentheses).
-
-    James Su <suzhe@tsinghua.org.cn>
-        main upstream author
+Files: *
+Copyright: 2002-2006, James Su <suzhe@tsinghua.org.cn> and other contributors.
     Cougar Liu <liuspider@users.sourceforge.net>
         skim support (in skim/)
-
     Mike FABIAN <mfabian@suse.de>
         IPA-X-SAMPA (in tables/additional/)
     Joerg Haustein <jchaustein@gmx.de>
@@ -59,43 +49,27 @@ Upstream Authors:
         Erbi-QS (in tables/zh/)
     Zen XioCiun and others
         Wu (in tables/zh/)
+License: GPL-2+
 
-Upstream copyright and license:
+Files: debian/*
+Copyright: 2003 Anthony Fok <foka@debian.org>
+           2004-2007 Ming Hua <minghua@rice.edu>
+           2004-2007 Osamu Aoki <osamu@debian.org>
+           2008-2009 LI Daobing <lidaobing@gmail.com>
+           2012-2014 Tz-Huan Huang <tzhuan@gmail.com>
+           2014-2018 Rolf Leggewie <foss@rolf.leggewie.biz>
+License: GPL-2+
 
-    The scim-tables package is distributed under GNU GPL.  The Nippon input
-    method table included in this source package (and the scim-tables-ja
-    binary package) is derived from the KANJIDIC data files maintained by Jim
-    Breen <jwb@csse.monash.edu.au>, and this derivative work got the explicit
-    permission from the maintainer.  For the licensing detail of KANJIDIC data
-    files (note we don't distribute these files, we only distribute derivative
-    work base on it), see its license in
-    /usr/share/doc/scim-tables-ja/kanjidic_licence.html.
-
-    scim-tables - SCIM generic table input method module
-
-    Copyright (C) 2002-2006, James Su <suzhe@tsinghua.org.cn> and other
-    contributors.
-
-    This program is free software; you can redistribute it and/or modify
-    it under the terms of the GNU General Public License as published by
-    the Free Software Foundation; either version 2 of the License, or
-    (at your option) any later version.
-
-    This program is distributed in the hope that it will be useful,
-    but WITHOUT ANY WARRANTY; without even the implied warranty of
-    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
-    GNU General Public License for more details.
-
-    You should have received a copy of the GNU General Public License along
-    with this program; if not, write to the Free Software Foundation, Inc.,
-    51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
-
-Debian packaging copyright and license:
-
-    The Debian packaging work is done by Anthony Fok <foka@debian.org>, Ming
-    Hua <minghua-guest@users.alioth.debian.org>, and Osamu Aoki
-    <osamu@debian.org>.  It is licensed under the same license as scim-tables,
-    i.e., GPL v2 or later.
-
-On Debian systems, the complete text of the version 2 of GNU General Public
-License can be found in `/usr/share/common-licenses/GPL-2'.
+License: GPL-2+
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ On Debian systems, the complete text of the version 2 of GNU General Public
+ License can be found in `/usr/share/common-licenses/GPL-2'.
