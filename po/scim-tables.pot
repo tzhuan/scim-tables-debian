@@ -1,0 +1,811 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR James Su <suzhe@tsinghua.org.cn>
+# This file is distributed under the same license as the scim-tables package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: scim-tables 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/scim-im/scim-tables\n"
+"POT-Creation-Date: 2026-12-22 23:04+0900\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/scim_table_imengine.cpp:193 src/scim_table_imengine.cpp:1008
+msgid "Half Letter"
+msgstr ""
+
+#: src/scim_table_imengine.cpp:194 src/scim_table_imengine.cpp:1020
+msgid "Half Punct"
+msgstr ""
+
+#: src/scim_table_imengine.cpp:198
+msgid "The status of the current input method. Click to change it."
+msgstr ""
+
+#: src/scim_table_imengine.cpp:199
+msgid "The input mode of the letters. Click to toggle between half and full."
+msgstr ""
+
+#: src/scim_table_imengine.cpp:200
+msgid ""
+"The input mode of the puncutations. Click to toggle between half and full."
+msgstr ""
+
+#: src/scim_table_imengine.cpp:318
+msgid ""
+"Hot Keys:\n"
+"\n"
+"  "
+msgstr ""
+
+#: src/scim_table_imengine.cpp:320
+msgid ""
+"    Switch between full/half width letter mode.\n"
+"\n"
+"  "
+msgstr ""
+
+#: src/scim_table_imengine.cpp:322
+msgid ""
+"    Switch between full/half width punctuation mode.\n"
+"\n"
+"  "
+msgstr ""
+
+#: src/scim_table_imengine.cpp:324
+msgid ""
+"    Switch between Forward/Input mode.\n"
+"\n"
+"  "
+msgstr ""
+
+#: src/scim_table_imengine.cpp:326
+msgid ""
+"    Add a new phrase.\n"
+"\n"
+"  "
+msgstr ""
+
+#: src/scim_table_imengine.cpp:328
+msgid ""
+"    Delete the selected phrase.\n"
+"\n"
+msgstr ""
+
+#: src/scim_table_imengine.cpp:329
+msgid ""
+"  Control+Down:\n"
+"    Move lookup cursor to next shorter phrase\n"
+"    Only available when LongPhraseFirst option is set.\n"
+"\n"
+msgstr ""
+
+#: src/scim_table_imengine.cpp:331
+msgid ""
+"  Control+Up:\n"
+"    Move lookup cursor to previous longer phrase\n"
+"    Only available when LongPhraseFirst option is set.\n"
+"\n"
+msgstr ""
+
+#: src/scim_table_imengine.cpp:333
+msgid ""
+"  Esc:\n"
+"    reset the input method.\n"
+"\n"
+"\n"
+msgstr ""
+
+#: src/scim_table_imengine.cpp:334
+msgid ""
+"How to add a phrase:\n"
+"    Input the new phrase as normal, then press the\n"
+"  hot key. A hint will be shown to let you input a key\n"
+"  for this phrase.\n"
+"    Input a key then press the space bar.\n"
+"  A hint will be shown to indicate whether\n"
+"  the phrase was added sucessfully.\n"
+msgstr ""
+
+#: src/scim_table_imengine.cpp:989
+msgid "En"
+msgstr ""
+
+#: src/scim_table_imengine.cpp:1008
+msgid "Full Letter"
+msgstr ""
+
+#: src/scim_table_imengine.cpp:1020
+msgid "Full Punct"
+msgstr ""
+
+#: src/scim_table_imengine.cpp:1849
+msgid "Input a key string for phrase: "
+msgstr ""
+
+#: src/scim_table_imengine.cpp:1851
+msgid "Success."
+msgstr ""
+
+#: src/scim_table_imengine.cpp:1854
+msgid "Failed."
+msgstr ""
+
+#: src/scim_make_table.cpp:139
+msgid ""
+"Too few arguments!\n"
+"Usage:\n"
+"  scim-make-table <table_file> [options]\n"
+"\n"
+"  table_file\tthe table file for table module\n"
+"  -b\t\tconvert to binary format, otherwise to text format\n"
+"  -o output\tsave new table to file output\n"
+"  -no\t\tdo not save new phrase table\n"
+"  -if ifreq\tload phrase frequencies from this file\n"
+"  -of ofreq\tsave phrase frequencies to this file\n"
+"  -s file\tspecifiy the source file to count phrase ages.\n"
+msgstr ""
+
+#: src/scim_make_table.cpp:163
+msgid "option -no cannot be used with -o\n"
+msgstr ""
+
+#: src/scim_make_table.cpp:172
+msgid "option -o cannot be used with -no\n"
+msgstr ""
+
+#: src/scim_make_table.cpp:176 src/scim_make_table.cpp:185
+#: src/scim_make_table.cpp:194
+msgid "No argument for option "
+msgstr ""
+
+#: src/scim_make_table.cpp:210
+msgid "Invalid option: "
+msgstr ""
+
+#: src/scim_make_table.cpp:216
+msgid "Loading table file "
+msgstr ""
+
+#: src/scim_make_table.cpp:216 src/scim_make_table.cpp:237
+#: src/scim_make_table.cpp:245
+msgid " ...\n"
+msgstr ""
+
+#: src/scim_make_table.cpp:221
+msgid "table file load failed!"
+msgstr ""
+
+#: src/scim_make_table.cpp:237
+msgid "Saving frequency table file "
+msgstr ""
+
+#: src/scim_make_table.cpp:239
+msgid "frequency table file load failed!"
+msgstr ""
+
+#: src/scim_make_table.cpp:245
+msgid "Saving table file "
+msgstr ""
+
+#: src/scim_make_table.cpp:248
+msgid "Table file save failed!"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:104
+msgid "Generic Table"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:109
+msgid "An IMEngine Module which uses generic table input method file."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:217
+msgid "Full width _punctuation:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:219
+msgid "Select full width puncutation keys"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:221
+msgid ""
+"The key events to switch full/half width punctuation input mode. Click on "
+"the button on the right to edit it."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:234
+msgid "Full width _letter:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:236
+msgid "Select full width letter keys"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:238
+msgid ""
+"The key events to switch full/half width letter input mode. Click on the "
+"button on the right to edit it."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:251
+msgid "_Mode switch:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:253
+msgid "Select mode switch keys"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:255
+msgid ""
+"The key events to change current input mode. Click on the button on the "
+"right to edit it."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:271
+msgid "_Add phrase:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:273
+msgid "Select add phrase keys."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:275
+msgid ""
+"The key events to add a new user defined phrase. Click on the button on the "
+"right to edit it."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:289
+msgid "_Delete phrase:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:291
+msgid "Select delete phrase keys."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:293
+msgid ""
+"The key events to delete a selected phrase. Click on the button on the right "
+"to edit it."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1981
+msgid "_Cancel"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1982
+msgid "_OK"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:492
+msgid "Show _prompt"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:499
+msgid "Show key _hint"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:506
+msgid "Save _user table in binary format"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:513
+msgid "Show the u_ser defined phrases first"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:520
+msgid "Show the _longer phrases first"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:527
+msgid "_Reload the table when its file changes"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:538
+msgid "Check _interval (seconds):"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:574
+msgid ""
+"If this option is checked, the key prompt of the currently selected phrase "
+"will be shown."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:578
+msgid ""
+"If this option is checked, the remaining keystrokes of the phrases will be "
+"shown on the lookup table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:582
+msgid ""
+"If this option is checked, the user table will be stored with binary format, "
+"this will increase the loading speed."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:586
+msgid ""
+"If this option is checked, the user defined phrases will be shown in front "
+"of others. "
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:590
+msgid ""
+"If this option is checked, the longer phrase will be shown in front of "
+"others. "
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:594
+msgid ""
+"If this option is checked, a table whose file has been modified on disk will "
+"be reloaded automatically the next time a text field is focused."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:604
+msgid "How often, at most, the table file is checked for changes."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:690
+msgid "The installed tables:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:722
+msgid "Name"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:743
+msgid "Language"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:759
+msgid "Type"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:775
+msgid "File"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:796
+msgid "_Install"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:803
+msgid "Install a new table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:810
+msgid "_Delete"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:816
+msgid "Delete the selected table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:823
+msgid "_Properties"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:829
+msgid "Edit the properties of the selected table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:859
+msgid "Generic"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:864
+msgid "Keyboard"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:869
+msgid "Table Management"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1154
+msgid "Select an icon file"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1285
+msgid "User"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1285
+msgid "System"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1464
+#, c-format
+msgid "Failed to install the table to %s!"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1505
+msgid ""
+"Failed to install the table! A table with the same file name was already "
+"installed."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1512
+msgid ""
+"A table with the same file name was already installed. Do you want to "
+"overwrite it?"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1560
+msgid ""
+"Failed to install the table! Another version of this table was already "
+"installed."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1567
+msgid ""
+"Another version of this table was already installed. Do you want to replace "
+"it with the new one?"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1611
+msgid "Failed to install the table! It's already in table file directory."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1624
+msgid "Failed to load the table file!"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1645
+msgid "Please select the table file to be installed."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1666
+msgid "Failed to delete the table file!"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1697
+#, c-format
+msgid "Can not delete the file %s!"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1708
+msgid "Are you sure to delete this table file?"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1718
+#: src/scim_table_imengine_setup.cpp:2153
+#: src/scim_table_imengine_setup.cpp:2166
+#: src/scim_table_imengine_setup.cpp:2179
+#: src/scim_table_imengine_setup.cpp:2192
+#: src/scim_table_imengine_setup.cpp:2205
+#: src/scim_table_imengine_setup.cpp:2218
+#: src/scim_table_imengine_setup.cpp:2231
+#: src/scim_table_imengine_setup.cpp:2244
+#: src/scim_table_imengine_setup.cpp:2258
+#: src/scim_table_imengine_setup.cpp:2274
+#: src/scim_table_imengine_setup.cpp:2286
+msgid "True"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1720
+msgid "False"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1946
+msgid "Split Keys:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1947
+msgid "The key strokes to split inputted string."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1949
+msgid "Commit Keys:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1950
+msgid "The key strokes to commit converted result to client."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1952
+msgid "Forward Keys:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1953
+msgid "The key strokes to forward inputted string to client."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1955
+msgid "Select Keys:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1956
+msgid "The key strokes to select candidate phrases in lookup table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1958
+msgid "Page Up Keys:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1959
+msgid "The lookup table page up keys"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1961
+msgid "Page Down Keys:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1962
+msgid "The lookup table page down keys"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1978
+msgid "Table Properties"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:1998
+msgid "Name:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2003
+msgid "The name of this table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2007
+msgid "Author:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2012
+msgid "The author of this table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2016
+msgid "UUID:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2021
+msgid "The unique ID of this table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2025
+msgid "Serial Number:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2030
+msgid "The serial number of this table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2034
+msgid "Icon File:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2044
+msgid "Browse"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2051
+msgid "The icon file of this table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2055
+msgid "Supported Languages:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2060
+msgid "The languages supported by this table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2064
+msgid "Status Prompt:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2069
+msgid "A prompt string to be shown in status area."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2073
+msgid "Symbol:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2080
+msgid ""
+"A few characters identifying this table, drawn as text where an icon cannot "
+"follow the theme's colours, such as a tray item. Defaults to the first "
+"character of the name."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2086
+msgid "Valid Input Chars:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2091
+msgid "The valid input chars of this table."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2095
+msgid "Multi Wildcard Char:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2101
+msgid ""
+"The multi wildcard chars of this table. These chars can be used to match one "
+"or more arbitrary chars."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2106
+msgid "Single Wildcard Char:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2112
+msgid ""
+"The single wildcard chars of this table.These chars can be used to match one "
+"arbitrary char."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2129
+msgid "..."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2142
+msgid "Max Key Length:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2148
+msgid "The maxmium length of key strings."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2152
+msgid "Show Key Prompt:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2160
+msgid "If true then the key prompts will be shown instead of the raw keys."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2165
+msgid "Auto Select:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2173
+msgid ""
+"If true then the first candidate phrase will be selected automatically when "
+"inputing the next key."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2178
+msgid "Auto Wildcard:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2186
+msgid ""
+"If true then a multi wildcard char will be appended to the end of the "
+"inputted key string when searching phrases."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2191
+msgid "Auto Commit:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2199
+msgid ""
+"If true then the converted result string will be committed to client "
+"automatically."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2204
+msgid "Auto Split:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2212
+msgid ""
+"If true then the inputted key string will be split automatically when "
+"necessary."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2217
+msgid "Discard Invalid Key:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2225
+msgid ""
+"If true then the invalid key will be discarded automatically.This option is "
+"only valid when Auto Select and Auto Commit is true."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2230
+msgid "Dynamic Adjust:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2238
+msgid "If true then the phrases' frequencies will be adjusted dynamically."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2243
+msgid "Auto Fill Preedit Area:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2251
+msgid ""
+"If true then the preedit string will be filled up with the current candiate "
+"phrase automatically.This option is only valid when Auto Select is TRUE."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2257
+msgid "Always Show Lookup Table:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2265
+msgid ""
+"If true then the lookup table will always be shown when any candidate phrase "
+"is available. Otherwise the lookup table will only be shown when necessary.\n"
+"If Auto Fill is false, then this option will be no effect, and always be "
+"true."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2273
+msgid "Default Full Width Punct:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2281
+msgid "If true then full width punctuations will be inputted by default."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2285
+msgid "Default Full Width Letter:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2293
+msgid "If true then full width letters will be inputted by default."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2394
+msgid "Invalid icon file."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2399
+msgid "Invalid languages."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2404
+msgid "Invalid status prompt."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2414
+msgid "Invalid symbol. At most 4 characters."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2423
+msgid "Invalid multi wildcard chars."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2435
+msgid "Invalid single wildcard chars."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2443
+msgid "Invalid commit keys."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2448
+msgid "Invalid select keys."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2453
+msgid "Invalid page up keys."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2458
+msgid "Invalid page down keys."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2464
+msgid "Invalid max key length."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2567
+#, c-format
+msgid "Failed to save table %s!"
+msgstr ""
