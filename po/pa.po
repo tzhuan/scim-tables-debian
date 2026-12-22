@@ -7,8 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: scim-tables\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2012-10-10 14:56+0800\n"
+"Report-Msgid-Bugs-To: https://github.com/scim-im/scim-tables\n"
+"POT-Creation-Date: 2026-12-22 23:04+0900\n"
 "PO-Revision-Date: 2005-09-07 12:41+0530\n"
 "Last-Translator: Amanpreet Singh Brar <amanpreetalam@yahoo.com>\n"
 "Language-Team: Punjabi <fedora-trans-pa@redhat.com>\n"
@@ -19,28 +19,28 @@ msgstr ""
 "X-Generator: KBabel 1.9.1\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: ../src/scim_table_imengine.cpp:183
-msgid "Full/Half Letter"
-msgstr "ਪੂਰਾ/ਅੱਧੇ ਅੱਖਰ"
+#: src/scim_table_imengine.cpp:193 src/scim_table_imengine.cpp:1008
+msgid "Half Letter"
+msgstr "ਅੱਧੇ ਅੱਖਰ"
 
-#: ../src/scim_table_imengine.cpp:184
-msgid "Full/Half Punct"
+#: src/scim_table_imengine.cpp:194 src/scim_table_imengine.cpp:1020
+msgid "Half Punct"
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:188
+#: src/scim_table_imengine.cpp:198
 msgid "The status of the current input method. Click to change it."
 msgstr "ਮੌਜੂਦਾ ਇੰਪੁੱਟ ਢੰਗ ਦੀ ਸਥਿਤੀ ਹੈ। ਤਬਦੀਲ ਕਰਨ ਲਈ ਦਬਾਉ।"
 
-#: ../src/scim_table_imengine.cpp:189
+#: src/scim_table_imengine.cpp:199
 msgid "The input mode of the letters. Click to toggle between half and full."
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:190
+#: src/scim_table_imengine.cpp:200
 msgid ""
 "The input mode of the puncutations. Click to toggle between half and full."
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:302
+#: src/scim_table_imengine.cpp:318
 msgid ""
 "Hot Keys:\n"
 "\n"
@@ -50,41 +50,41 @@ msgstr ""
 "\n"
 "  "
 
-#: ../src/scim_table_imengine.cpp:304
+#: src/scim_table_imengine.cpp:320
 msgid ""
 "    Switch between full/half width letter mode.\n"
 "\n"
 "  "
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:306
+#: src/scim_table_imengine.cpp:322
 msgid ""
 "    Switch between full/half width punctuation mode.\n"
 "\n"
 "  "
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:308
+#: src/scim_table_imengine.cpp:324
 msgid ""
 "    Switch between Forward/Input mode.\n"
 "\n"
 "  "
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:310
+#: src/scim_table_imengine.cpp:326
 msgid ""
 "    Add a new phrase.\n"
 "\n"
 "  "
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:312
+#: src/scim_table_imengine.cpp:328
 msgid ""
 "    Delete the selected phrase.\n"
 "\n"
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:313
+#: src/scim_table_imengine.cpp:329
 msgid ""
 "  Control+Down:\n"
 "    Move lookup cursor to next shorter phrase\n"
@@ -92,7 +92,7 @@ msgid ""
 "\n"
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:315
+#: src/scim_table_imengine.cpp:331
 msgid ""
 "  Control+Up:\n"
 "    Move lookup cursor to previous longer phrase\n"
@@ -100,7 +100,7 @@ msgid ""
 "\n"
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:317
+#: src/scim_table_imengine.cpp:333
 msgid ""
 "  Esc:\n"
 "    reset the input method.\n"
@@ -108,7 +108,7 @@ msgid ""
 "\n"
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:318
+#: src/scim_table_imengine.cpp:334
 msgid ""
 "How to add a phrase:\n"
 "    Input the new phrase as normal, then press the\n"
@@ -119,23 +119,31 @@ msgid ""
 "  the phrase was added sucessfully.\n"
 msgstr ""
 
-#: ../src/scim_table_imengine.cpp:838
+#: src/scim_table_imengine.cpp:989
 msgid "En"
 msgstr "En"
 
-#: ../src/scim_table_imengine.cpp:1688
+#: src/scim_table_imengine.cpp:1008
+msgid "Full Letter"
+msgstr "ਪੂਰਾ ਅੱਖਰ"
+
+#: src/scim_table_imengine.cpp:1020
+msgid "Full Punct"
+msgstr ""
+
+#: src/scim_table_imengine.cpp:1849
 msgid "Input a key string for phrase: "
 msgstr "ਪੈਰੇ ਲਈ ਇੱਕ ਸਵਿੱਚ ਸਤਰ ਇੰਪੁੱਟ: "
 
-#: ../src/scim_table_imengine.cpp:1690
+#: src/scim_table_imengine.cpp:1851
 msgid "Success."
 msgstr "ਸਫਲ ਹੈ।"
 
-#: ../src/scim_table_imengine.cpp:1693
+#: src/scim_table_imengine.cpp:1854
 msgid "Failed."
 msgstr "ਅਸਫ਼ਲ ਹੈ।"
 
-#: ../src/scim_make_table.cpp:138
+#: src/scim_make_table.cpp:139
 msgid ""
 "Too few arguments!\n"
 "Usage:\n"
@@ -150,601 +158,592 @@ msgid ""
 "  -s file\tspecifiy the source file to count phrase ages.\n"
 msgstr ""
 
-#: ../src/scim_make_table.cpp:162
+#: src/scim_make_table.cpp:163
 msgid "option -no cannot be used with -o\n"
 msgstr ""
 
-#: ../src/scim_make_table.cpp:171
+#: src/scim_make_table.cpp:172
 msgid "option -o cannot be used with -no\n"
 msgstr ""
 
-#: ../src/scim_make_table.cpp:175 ../src/scim_make_table.cpp:184
-#: ../src/scim_make_table.cpp:193
+#: src/scim_make_table.cpp:176 src/scim_make_table.cpp:185
+#: src/scim_make_table.cpp:194
 msgid "No argument for option "
 msgstr "ਚੋਣ ਲਈ ਕਿਸੇ ਆਰਗੂਮਿੰਟ ਦੀ ਲੋੜ ਨਹੀਂ "
 
-#: ../src/scim_make_table.cpp:209
+#: src/scim_make_table.cpp:210
 msgid "Invalid option: "
 msgstr "ਗਲਤ ਚੋਣ: "
 
-#: ../src/scim_make_table.cpp:215
+#: src/scim_make_table.cpp:216
 msgid "Loading table file "
 msgstr "ਸਾਰਣੀ ਫਾਇਲ ਲੋਡ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ "
 
-#: ../src/scim_make_table.cpp:215 ../src/scim_make_table.cpp:228
-#: ../src/scim_make_table.cpp:234
+#: src/scim_make_table.cpp:216 src/scim_make_table.cpp:237
+#: src/scim_make_table.cpp:245
 msgid " ...\n"
 msgstr " ...\n"
 
-#: ../src/scim_make_table.cpp:218
+#: src/scim_make_table.cpp:221
 msgid "table file load failed!"
 msgstr "ਸਾਰਣੀ ਫਾਇਲ ਲੋਡ ਕਰਨਾ ਅਸਫ਼ਲ ਹੈ!"
 
-#: ../src/scim_make_table.cpp:228
+#: src/scim_make_table.cpp:237
 msgid "Saving frequency table file "
 msgstr "ਫਰੀਕਿਊਂਨਸੀ ਸਾਰਣੀ ਫਾਇਲ ਸੰਭਾਲੀ ਜਾ ਰਹੀ ਹੈ "
 
-#: ../src/scim_make_table.cpp:230
+#: src/scim_make_table.cpp:239
 msgid "frequency table file load failed!"
 msgstr "ਫਰੀਕਿਊਂਨਸ ਸਾਰਣੀ ਫਾਇਲ ਸੰਭਾਲਣ ਲਈ ਅਸਫ਼ਲ!"
 
-#: ../src/scim_make_table.cpp:234
+#: src/scim_make_table.cpp:245
 msgid "Saving table file "
 msgstr "ਸਾਰਣੀ ਫਾਇਲ ਸੰਭਾਲੀ ਜਾ ਰਹੀ ਹੈ "
 
-#: ../src/scim_make_table.cpp:237
+#: src/scim_make_table.cpp:248
 msgid "Table file save failed!"
 msgstr "ਸਾਰਣੀ ਫਾਇਲ ਸੰਭਾਲਣ ਲਈ ਅਸਫ਼ਲ ਹੈ!"
 
-#: ../src/scim_table_imengine_setup.cpp:125
+#: src/scim_table_imengine_setup.cpp:104
 msgid "Generic Table"
 msgstr "ਸਧਾਰਨ ਸਾਰਣੀ"
 
-#: ../src/scim_table_imengine_setup.cpp:130
+#: src/scim_table_imengine_setup.cpp:109
 msgid "An IMEngine Module which uses generic table input method file."
 msgstr ""
 
-#. label
-#: ../src/scim_table_imengine_setup.cpp:236
+#: src/scim_table_imengine_setup.cpp:217
 msgid "Full width _punctuation:"
 msgstr ""
 
-#. title
-#: ../src/scim_table_imengine_setup.cpp:238
+#: src/scim_table_imengine_setup.cpp:219
 msgid "Select full width puncutation keys"
 msgstr ""
 
-#. tooltip
-#: ../src/scim_table_imengine_setup.cpp:240
+#: src/scim_table_imengine_setup.cpp:221
 msgid ""
 "The key events to switch full/half width punctuation input mode. Click on "
 "the button on the right to edit it."
 msgstr ""
 
-#. label
-#: ../src/scim_table_imengine_setup.cpp:253
+#: src/scim_table_imengine_setup.cpp:234
 msgid "Full width _letter:"
 msgstr ""
 
-#. title
-#: ../src/scim_table_imengine_setup.cpp:255
+#: src/scim_table_imengine_setup.cpp:236
 msgid "Select full width letter keys"
 msgstr ""
 
-#. tooltip
-#: ../src/scim_table_imengine_setup.cpp:257
+#: src/scim_table_imengine_setup.cpp:238
 msgid ""
 "The key events to switch full/half width letter input mode. Click on the "
 "button on the right to edit it."
 msgstr ""
 
-#. label
-#: ../src/scim_table_imengine_setup.cpp:270
+#: src/scim_table_imengine_setup.cpp:251
 msgid "_Mode switch:"
 msgstr "ਢੰਗ ਸ਼ੈਲੀ(_M):"
 
-#. title
-#: ../src/scim_table_imengine_setup.cpp:272
+#: src/scim_table_imengine_setup.cpp:253
 msgid "Select mode switch keys"
 msgstr ""
 
-#. tooltip
-#: ../src/scim_table_imengine_setup.cpp:274
+#: src/scim_table_imengine_setup.cpp:255
 msgid ""
 "The key events to change current input mode. Click on the button on the "
 "right to edit it."
 msgstr ""
 
-#. label
-#: ../src/scim_table_imengine_setup.cpp:290
+#: src/scim_table_imengine_setup.cpp:271
 msgid "_Add phrase:"
 msgstr "ਪੈਰਾ ਸ਼ਾਮਲ(_A):"
 
-#. title
-#: ../src/scim_table_imengine_setup.cpp:292
+#: src/scim_table_imengine_setup.cpp:273
 msgid "Select add phrase keys."
 msgstr "ਜੋੜਨ ਲਈ ਪੈਰਾ ਸਵਿੱਚ ਚੁਣੋ:"
 
-#. tooltip
-#: ../src/scim_table_imengine_setup.cpp:294
+#: src/scim_table_imengine_setup.cpp:275
 msgid ""
 "The key events to add a new user defined phrase. Click on the button on the "
 "right to edit it."
 msgstr ""
 
-#. label
-#: ../src/scim_table_imengine_setup.cpp:308
+#: src/scim_table_imengine_setup.cpp:289
 msgid "_Delete phrase:"
 msgstr "ਪੈਰਾ ਹਟਾਓ(_D):"
 
-#. title
-#: ../src/scim_table_imengine_setup.cpp:310
+#: src/scim_table_imengine_setup.cpp:291
 msgid "Select delete phrase keys."
 msgstr "ਪੈਰਾ ਸਵਿੱਚ ਹਟਾਉਣ ਲਈ ਚੁਣੋ।"
 
-#. tooltip
-#: ../src/scim_table_imengine_setup.cpp:312
+#: src/scim_table_imengine_setup.cpp:293
 msgid ""
 "The key events to delete a selected phrase. Click on the button on the right "
 "to edit it."
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:443
+#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1981
+msgid "_Cancel"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1982
+msgid "_OK"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:492
 msgid "Show _prompt"
 msgstr "ਪਰਾਉਟ ਵੇਖਾਓ(_p)"
 
-#: ../src/scim_table_imengine_setup.cpp:448
+#: src/scim_table_imengine_setup.cpp:499
 msgid "Show key _hint"
 msgstr "ਸਵਿੱਚ ਸੰਕੇਤ ਵੇਖਾਓ(_h)"
 
-#: ../src/scim_table_imengine_setup.cpp:453
+#: src/scim_table_imengine_setup.cpp:506
 msgid "Save _user table in binary format"
 msgstr "ਉਪਭੋਗੀ ਸਾਰਣੀ ਬਾਈਨਰੀ ਫਾਰਮਿਟ ਵਿੱਚ ਸੰਭਾਲੋ(_u)"
 
-#: ../src/scim_table_imengine_setup.cpp:458
+#: src/scim_table_imengine_setup.cpp:513
 msgid "Show the u_ser defined phrases first"
 msgstr "ਉਪਭੋਗੀ ਪਰਿਭਾਸ਼ਤ ਪਹਿਲਾਂ ਵੇਖਾਓ(_s)"
 
-#: ../src/scim_table_imengine_setup.cpp:463
+#: src/scim_table_imengine_setup.cpp:520
 msgid "Show the _longer phrases first"
 msgstr "ਲੰਮਾ ਪੈਰਾ ਪਹਿਲਾਂ ਵੇਖਾਓ(_l)"
 
-#: ../src/scim_table_imengine_setup.cpp:487
+#: src/scim_table_imengine_setup.cpp:527
+msgid "_Reload the table when its file changes"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:538
+msgid "Check _interval (seconds):"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:574
 msgid ""
 "If this option is checked, the key prompt of the currently selected phrase "
 "will be shown."
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:491
+#: src/scim_table_imengine_setup.cpp:578
 msgid ""
 "If this option is checked, the remaining keystrokes of the phrases will be "
 "shown on the lookup table."
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:495
+#: src/scim_table_imengine_setup.cpp:582
 msgid ""
 "If this option is checked, the user table will be stored with binary format, "
 "this will increase the loading speed."
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:499
+#: src/scim_table_imengine_setup.cpp:586
 msgid ""
 "If this option is checked, the user defined phrases will be shown in front "
 "of others. "
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:503
+#: src/scim_table_imengine_setup.cpp:590
 msgid ""
 "If this option is checked, the longer phrase will be shown in front of "
 "others. "
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:620
+#: src/scim_table_imengine_setup.cpp:594
+msgid ""
+"If this option is checked, a table whose file has been modified on disk will "
+"be reloaded automatically the next time a text field is focused."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:604
+msgid "How often, at most, the table file is checked for changes."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:690
 msgid "The installed tables:"
 msgstr "ਇੰਸਟਾਲ ਹੋਈ ਸਾਰਣੀ:"
 
-#: ../src/scim_table_imengine_setup.cpp:655
+#: src/scim_table_imengine_setup.cpp:722
 msgid "Name"
 msgstr "ਨਾਂ"
 
-#: ../src/scim_table_imengine_setup.cpp:676
+#: src/scim_table_imengine_setup.cpp:743
 msgid "Language"
 msgstr "ਭਾਸ਼ਾ"
 
-#: ../src/scim_table_imengine_setup.cpp:692
+#: src/scim_table_imengine_setup.cpp:759
 msgid "Type"
 msgstr "ਕਿਸਮ"
 
-#: ../src/scim_table_imengine_setup.cpp:708
+#: src/scim_table_imengine_setup.cpp:775
 msgid "File"
 msgstr "ਫਾਇਲ"
 
-#: ../src/scim_table_imengine_setup.cpp:734
+#: src/scim_table_imengine_setup.cpp:796
 msgid "_Install"
 msgstr "ਇੰਸਟਾਲ(_I)"
 
-#: ../src/scim_table_imengine_setup.cpp:739
+#: src/scim_table_imengine_setup.cpp:803
 msgid "Install a new table."
 msgstr "ਨਵੀਂ ਸਾਰਣੀ ਇੰਸਟਾਲ ਕਰੋ।"
 
-#: ../src/scim_table_imengine_setup.cpp:750
+#: src/scim_table_imengine_setup.cpp:810
 msgid "_Delete"
 msgstr "ਹਟਾਓ(_D)"
 
-#: ../src/scim_table_imengine_setup.cpp:754
+#: src/scim_table_imengine_setup.cpp:816
 msgid "Delete the selected table."
 msgstr "ਚੁਣੀ ਸਾਰਣੀ ਹਟਾਓ।"
 
-#: ../src/scim_table_imengine_setup.cpp:765
+#: src/scim_table_imengine_setup.cpp:823
 msgid "_Properties"
 msgstr "ਵਿਸ਼ੇਸਤਾ(_P)"
 
-#: ../src/scim_table_imengine_setup.cpp:769
+#: src/scim_table_imengine_setup.cpp:829
 msgid "Edit the properties of the selected table."
 msgstr "ਚੁਣੀ ਸਾਰਣੀ ਦੀ ਵਿਸ਼ੇਸਤਾ ਸੋਧ ਹੈ।"
 
-#. Create the label for this note page.
-#: ../src/scim_table_imengine_setup.cpp:806
+#: src/scim_table_imengine_setup.cpp:859
 msgid "Generic"
 msgstr "ਵਿਆਪਕ"
 
-#. Create the label for this note page.
-#: ../src/scim_table_imengine_setup.cpp:814
+#: src/scim_table_imengine_setup.cpp:864
 msgid "Keyboard"
 msgstr "ਕੀਬੋਰਡ"
 
-#. Create the label for this note page.
-#: ../src/scim_table_imengine_setup.cpp:824
+#: src/scim_table_imengine_setup.cpp:869
 msgid "Table Management"
 msgstr "ਸਾਰਣੀ ਪਰਬੰਧਨ"
 
-#: ../src/scim_table_imengine_setup.cpp:1028
-#: ../src/scim_table_imengine_setup.cpp:1035
+#: src/scim_table_imengine_setup.cpp:1154
 msgid "Select an icon file"
 msgstr "ਇੱਕ ਆਈਕਾਨ ਫਾਇਲ ਚੁਣੋ"
 
-#: ../src/scim_table_imengine_setup.cpp:1165
+#: src/scim_table_imengine_setup.cpp:1285
 msgid "User"
 msgstr "ਉਪਭੋਗੀ"
 
-#: ../src/scim_table_imengine_setup.cpp:1165
+#: src/scim_table_imengine_setup.cpp:1285
 msgid "System"
 msgstr "ਸਿਸਟਮ"
 
-#: ../src/scim_table_imengine_setup.cpp:1335
-#: ../src/scim_table_imengine_setup.cpp:1342
-msgid "Please select the table file to be installed."
-msgstr "ਕਿਰਪਾ ਕਰਕੇ ਸਾਰਣੀ ਫਾਇਲ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਚੁਣੋ।"
+#: src/scim_table_imengine_setup.cpp:1464
+#, c-format
+msgid "Failed to install the table to %s!"
+msgstr "ਸਾਰਣੀ %s ਨੂੰ ਇੰਸਟਾਲ ਲਈ ਅਸਫ਼ਲ ਹੈ!"
 
-#: ../src/scim_table_imengine_setup.cpp:1375
-msgid "Failed to install the table! It's already in table file directory."
-msgstr "ਸਾਰਣੀ ਨੂੰ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਅਸਫ਼ਲ ਹੈ! ਇਹ ਪਹਿਲਾਂ ਹੀ ਸਾਰਣੀ ਫਾਇਲ ਡਾਈਰੈਕਟਰੀ ਹੈ।"
+#: src/scim_table_imengine_setup.cpp:1505
+msgid ""
+"Failed to install the table! A table with the same file name was already "
+"installed."
+msgstr "ਸਾਰਣੀ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਅਸਫ਼ਲ ਹੈ! ਇਸ ਨਾਂ ਨਾਲ ਪਹਿਲਾਂ ਹੀ ਇੱਕ ਫਾਇਲ ਇੰਸਟਾਲ ਹੈ।"
 
-#: ../src/scim_table_imengine_setup.cpp:1394
-msgid "Failed to load the table file!"
-msgstr "ਸਾਰਣੀ ਫਾਇਲ ਲੋਡ ਕਰਨ ਲਈ ਅਸਫ਼ਲ ਹੈ!"
+#: src/scim_table_imengine_setup.cpp:1512
+msgid ""
+"A table with the same file name was already installed. Do you want to "
+"overwrite it?"
+msgstr "ਇਸ ਨਾਂ ਨਾਲ ਇੱਕ ਸਾਰਣੀ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦਾ ਹੈ। ਕੀ ਤੁਸੀਂ ਉਸ ਉੱਪਰ ਹੀ ਲਿਖਣਾ ਚਾਹੁੰਦੇ ਹੋ?"
 
-#: ../src/scim_table_imengine_setup.cpp:1414
+#: src/scim_table_imengine_setup.cpp:1560
 msgid ""
 "Failed to install the table! Another version of this table was already "
 "installed."
 msgstr "ਸਾਰਣੀ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਅਸਫ਼ਲ! ਇਸ ਸਾਰਣੀ ਦਾ ਇੱਕ ਵਰਜਨ ਪਹਿਲਾਂ ਹੀ ਇੰਸਟਾਲ ਹੈ।"
 
-#: ../src/scim_table_imengine_setup.cpp:1428
+#: src/scim_table_imengine_setup.cpp:1567
 msgid ""
 "Another version of this table was already installed. Do you want to replace "
 "it with the new one?"
 msgstr ""
 "ਇਸ ਸਾਰਣੀ ਦਾ ਇੱਕ ਵਰਜਨ ਪਹਿਲਾਂ ਹੀ ਇੰਸਟਾਲ ਹੈ। ਕੀ ਤੁਸੀਂ ਇਸ ਨੂੰ ਨਵੇਂ ਨਾਲ ਤਬਦੀਲ ਕਰਨ ਚਾਹੁੰਦੇ ਹੋ?"
 
-#: ../src/scim_table_imengine_setup.cpp:1454
-msgid ""
-"Failed to install the table! A table with the same file name was already "
-"installed."
-msgstr "ਸਾਰਣੀ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਅਸਫ਼ਲ ਹੈ! ਇਸ ਨਾਂ ਨਾਲ ਪਹਿਲਾਂ ਹੀ ਇੱਕ ਫਾਇਲ ਇੰਸਟਾਲ ਹੈ।"
+#: src/scim_table_imengine_setup.cpp:1611
+msgid "Failed to install the table! It's already in table file directory."
+msgstr "ਸਾਰਣੀ ਨੂੰ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਅਸਫ਼ਲ ਹੈ! ਇਹ ਪਹਿਲਾਂ ਹੀ ਸਾਰਣੀ ਫਾਇਲ ਡਾਈਰੈਕਟਰੀ ਹੈ।"
 
-#: ../src/scim_table_imengine_setup.cpp:1468
-msgid ""
-"A table with the same file name was already installed. Do you want to "
-"overwrite it?"
-msgstr "ਇਸ ਨਾਂ ਨਾਲ ਇੱਕ ਸਾਰਣੀ ਪਹਿਲਾਂ ਹੀ ਮੌਜੂਦਾ ਹੈ। ਕੀ ਤੁਸੀਂ ਉਸ ਉੱਪਰ ਹੀ ਲਿਖਣਾ ਚਾਹੁੰਦੇ ਹੋ?"
+#: src/scim_table_imengine_setup.cpp:1624
+msgid "Failed to load the table file!"
+msgstr "ਸਾਰਣੀ ਫਾਇਲ ਲੋਡ ਕਰਨ ਲਈ ਅਸਫ਼ਲ ਹੈ!"
 
-#: ../src/scim_table_imengine_setup.cpp:1487
-#, c-format
-msgid "Failed to install the table to %s!"
-msgstr "ਸਾਰਣੀ %s ਨੂੰ ਇੰਸਟਾਲ ਲਈ ਅਸਫ਼ਲ ਹੈ!"
+#: src/scim_table_imengine_setup.cpp:1645
+msgid "Please select the table file to be installed."
+msgstr "ਕਿਰਪਾ ਕਰਕੇ ਸਾਰਣੀ ਫਾਇਲ ਇੰਸਟਾਲ ਕਰਨ ਲਈ ਚੁਣੋ।"
 
-#: ../src/scim_table_imengine_setup.cpp:1524
+#: src/scim_table_imengine_setup.cpp:1666
+msgid "Failed to delete the table file!"
+msgstr "ਸਾਰਣੀ ਫਾਇਲ ਹਟਾਉਣ ਲਈ ਅਸਫ਼ਲ ਹੈ!"
+
+#: src/scim_table_imengine_setup.cpp:1697
 #, c-format
 msgid "Can not delete the file %s!"
 msgstr "ਫਾਇਲ %s ਨੂੰ ਹਟਾਇਆ ਨਹੀਂ ਜਾ ਸਕਦਾ ਹੈ!"
 
-#: ../src/scim_table_imengine_setup.cpp:1535
+#: src/scim_table_imengine_setup.cpp:1708
 msgid "Are you sure to delete this table file?"
 msgstr "ਕੀ ਤੁਸੀਂ ਇਹ ਸਾਰਣੀ ਹਟਾਉਣੀ ਚਾਹੁੰਦੇ ਹੋ?"
 
-#: ../src/scim_table_imengine_setup.cpp:1548
-msgid "Failed to delete the table file!"
-msgstr "ਸਾਰਣੀ ਫਾਇਲ ਹਟਾਉਣ ਲਈ ਅਸਫ਼ਲ ਹੈ!"
-
-#: ../src/scim_table_imengine_setup.cpp:1563
-#: ../src/scim_table_imengine_setup.cpp:2029
-#: ../src/scim_table_imengine_setup.cpp:2057
-#: ../src/scim_table_imengine_setup.cpp:2086
-#: ../src/scim_table_imengine_setup.cpp:2115
-#: ../src/scim_table_imengine_setup.cpp:2144
-#: ../src/scim_table_imengine_setup.cpp:2173
-#: ../src/scim_table_imengine_setup.cpp:2202
-#: ../src/scim_table_imengine_setup.cpp:2231
-#: ../src/scim_table_imengine_setup.cpp:2261
-#: ../src/scim_table_imengine_setup.cpp:2293
-#: ../src/scim_table_imengine_setup.cpp:2320
+#: src/scim_table_imengine_setup.cpp:1718
+#: src/scim_table_imengine_setup.cpp:2153
+#: src/scim_table_imengine_setup.cpp:2166
+#: src/scim_table_imengine_setup.cpp:2179
+#: src/scim_table_imengine_setup.cpp:2192
+#: src/scim_table_imengine_setup.cpp:2205
+#: src/scim_table_imengine_setup.cpp:2218
+#: src/scim_table_imengine_setup.cpp:2231
+#: src/scim_table_imengine_setup.cpp:2244
+#: src/scim_table_imengine_setup.cpp:2258
+#: src/scim_table_imengine_setup.cpp:2274
+#: src/scim_table_imengine_setup.cpp:2286
 msgid "True"
 msgstr "ਸੱਚ"
 
-#: ../src/scim_table_imengine_setup.cpp:1565
+#: src/scim_table_imengine_setup.cpp:1720
 msgid "False"
 msgstr "ਝੂਠ"
 
-#: ../src/scim_table_imengine_setup.cpp:1611
-#: ../src/scim_table_imengine_setup.cpp:1612
+#: src/scim_table_imengine_setup.cpp:1946
 msgid "Split Keys:"
 msgstr "ਵੰਡਣ ਸਵਿੱਚਾਂ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1613
+#: src/scim_table_imengine_setup.cpp:1947
 msgid "The key strokes to split inputted string."
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:1619
-#: ../src/scim_table_imengine_setup.cpp:1620
+#: src/scim_table_imengine_setup.cpp:1949
 msgid "Commit Keys:"
 msgstr "ਕਮਿਟ ਸਵਿੱਚਾਂ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1621
+#: src/scim_table_imengine_setup.cpp:1950
 msgid "The key strokes to commit converted result to client."
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:1627
-#: ../src/scim_table_imengine_setup.cpp:1628
+#: src/scim_table_imengine_setup.cpp:1952
 msgid "Forward Keys:"
 msgstr "ਅੱਗੇ ਸਵਿੱਚਾਂ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1629
+#: src/scim_table_imengine_setup.cpp:1953
 msgid "The key strokes to forward inputted string to client."
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:1635
-#: ../src/scim_table_imengine_setup.cpp:1636
+#: src/scim_table_imengine_setup.cpp:1955
 msgid "Select Keys:"
 msgstr "ਸਵਿੱਚਾਂ ਚੁਣੋ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1637
+#: src/scim_table_imengine_setup.cpp:1956
 msgid "The key strokes to select candidate phrases in lookup table."
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:1643
-#: ../src/scim_table_imengine_setup.cpp:1644
+#: src/scim_table_imengine_setup.cpp:1958
 msgid "Page Up Keys:"
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:1645
+#: src/scim_table_imengine_setup.cpp:1959
 msgid "The lookup table page up keys"
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:1651
-#: ../src/scim_table_imengine_setup.cpp:1652
+#: src/scim_table_imengine_setup.cpp:1961
 msgid "Page Down Keys:"
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:1653
+#: src/scim_table_imengine_setup.cpp:1962
 msgid "The lookup table page down keys"
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:1678
+#: src/scim_table_imengine_setup.cpp:1978
 msgid "Table Properties"
 msgstr "ਸਾਰਣੀ ਵਿਸ਼ੇਸਤਾ"
 
-#. Name
-#: ../src/scim_table_imengine_setup.cpp:1708
+#: src/scim_table_imengine_setup.cpp:1998
 msgid "Name:"
 msgstr "ਨਾਂ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1721
+#: src/scim_table_imengine_setup.cpp:2003
 msgid "The name of this table."
 msgstr "ਇਸ ਸਾਰਣੀ ਦਾ ਨਾਂ ਹੈ।"
 
-#. Author
-#: ../src/scim_table_imengine_setup.cpp:1731
+#: src/scim_table_imengine_setup.cpp:2007
 msgid "Author:"
 msgstr "ਲੇਖਕ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1744
+#: src/scim_table_imengine_setup.cpp:2012
 msgid "The author of this table."
 msgstr "ਇਸ ਸਾਰਣੀ ਦਾ ਲੇਖਕ ਹੈ।"
 
-#. UUID
-#: ../src/scim_table_imengine_setup.cpp:1754
+#: src/scim_table_imengine_setup.cpp:2016
 msgid "UUID:"
 msgstr "UUID:"
 
-#: ../src/scim_table_imengine_setup.cpp:1767
+#: src/scim_table_imengine_setup.cpp:2021
 msgid "The unique ID of this table."
 msgstr "ਇਸ ਸਾਰਣੀ ਦਾ ਵਿੱਲਖਣ ID ਹੈ।"
 
-#. Serial Number
-#: ../src/scim_table_imengine_setup.cpp:1777
+#: src/scim_table_imengine_setup.cpp:2025
 msgid "Serial Number:"
 msgstr "ਕ੍ਰਮ ਨੰਬਰ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1790
+#: src/scim_table_imengine_setup.cpp:2030
 msgid "The serial number of this table."
 msgstr "ਇਸ ਸਾਰਣੀ ਦਾ ਲੜੀ ਨੰਬਰ ਹੈ।"
 
-#. Icon file
-#: ../src/scim_table_imengine_setup.cpp:1800
+#: src/scim_table_imengine_setup.cpp:2034
 msgid "Icon File:"
 msgstr "ਆਈਕਾਨ ਫਾਇਲ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1821
+#: src/scim_table_imengine_setup.cpp:2044
 msgid "Browse"
 msgstr "ਝਲਕ"
 
-#: ../src/scim_table_imengine_setup.cpp:1829
+#: src/scim_table_imengine_setup.cpp:2051
 msgid "The icon file of this table."
 msgstr "ਇਸ ਸਾਰਣੀ ਦਾ ਆਈਕਾਨ ਫਾਇਲ ਹੈ।"
 
-#. Supported Languages
-#: ../src/scim_table_imengine_setup.cpp:1839
+#: src/scim_table_imengine_setup.cpp:2055
 msgid "Supported Languages:"
 msgstr "ਸਹਿਯੋਗੀ ਭਾਸ਼ਾਵਾਂ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1852
+#: src/scim_table_imengine_setup.cpp:2060
 msgid "The languages supported by this table."
 msgstr "ਇਸ ਸਾਰਣੀ ਰਾਹੀ ਸਹਾਇਕ ਭਾਸ਼ਾਵਾਂ ਹਨ।"
 
-#. Status Prompts
-#: ../src/scim_table_imengine_setup.cpp:1862
+#: src/scim_table_imengine_setup.cpp:2064
 msgid "Status Prompt:"
 msgstr "ਹਾਲਤ ਪਰਾਉਟ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1875
+#: src/scim_table_imengine_setup.cpp:2069
 msgid "A prompt string to be shown in status area."
 msgstr "ਹਾਲਤ ਖੇਤਰ ਵਿੱਚ ਇੱਕ ਪਰਾਉਟ ਸਤਰ ਵੇਖਾਈ ਜਾਵੇਗੀ।"
 
-#. Valid Input Chars
-#: ../src/scim_table_imengine_setup.cpp:1885
+#: src/scim_table_imengine_setup.cpp:2073
+msgid "Symbol:"
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2080
+msgid ""
+"A few characters identifying this table, drawn as text where an icon cannot "
+"follow the theme's colours, such as a tray item. Defaults to the first "
+"character of the name."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2086
 msgid "Valid Input Chars:"
 msgstr "ਗਲਤ ਇੰਪੁੱਟ ਅੱਖਰ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1898
+#: src/scim_table_imengine_setup.cpp:2091
 msgid "The valid input chars of this table."
 msgstr "ਇਸ ਸਾਰਣੀ ਵਿੱਚ ਗਲਤ ਇੰਪੁੱਟ ਅੱਖਰ ਹਨ।"
 
-#. Mulit Wildcard Char
-#: ../src/scim_table_imengine_setup.cpp:1908
+#: src/scim_table_imengine_setup.cpp:2095
 msgid "Multi Wildcard Char:"
 msgstr "ਬਹੁ ਵਾਇਲਡ-ਕਾਰਡ ਅੱਖਰ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1922
+#: src/scim_table_imengine_setup.cpp:2101
 msgid ""
 "The multi wildcard chars of this table. These chars can be used to match one "
 "or more arbitrary chars."
 msgstr ""
 
-#. Single Wildcard Char
-#: ../src/scim_table_imengine_setup.cpp:1933
+#: src/scim_table_imengine_setup.cpp:2106
 msgid "Single Wildcard Char:"
 msgstr "ਇੱਕਲਾ ਵਾਇਲਡ ਕਾਰਡ ਅੱਖਰ:"
 
-#: ../src/scim_table_imengine_setup.cpp:1947
+#: src/scim_table_imengine_setup.cpp:2112
 msgid ""
 "The single wildcard chars of this table.These chars can be used to match one "
 "arbitrary char."
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:1980
+#: src/scim_table_imengine_setup.cpp:2129
 msgid "..."
 msgstr "..."
 
-#. Max key length
-#: ../src/scim_table_imengine_setup.cpp:1998
+#: src/scim_table_imengine_setup.cpp:2142
 msgid "Max Key Length:"
 msgstr "ਵੱਧੋ-ਵੱਧ ਸਵਿੱਚ ਲੰਬਾਈ:"
 
-#: ../src/scim_table_imengine_setup.cpp:2012
+#: src/scim_table_imengine_setup.cpp:2148
 msgid "The maxmium length of key strings."
 msgstr "ਸਵਿੱਚ ਸਤਰਾਂ ਦੀ ਵੱਧੋ-ਵੱਧ ਲੰਬਾਈ ਹੈ।"
 
-#. Show key prompt.
-#: ../src/scim_table_imengine_setup.cpp:2022
+#: src/scim_table_imengine_setup.cpp:2152
 msgid "Show Key Prompt:"
 msgstr "ਸਵਿੱਚ ਪਰਾਉਟ ਵੇਖਾਓ:"
 
-#: ../src/scim_table_imengine_setup.cpp:2040
+#: src/scim_table_imengine_setup.cpp:2160
 msgid "If true then the key prompts will be shown instead of the raw keys."
 msgstr ""
 
-#. Auto Select
-#: ../src/scim_table_imengine_setup.cpp:2050
+#: src/scim_table_imengine_setup.cpp:2165
 msgid "Auto Select:"
 msgstr "ਸਵੈ-ਚੋਣ:"
 
-#: ../src/scim_table_imengine_setup.cpp:2068
+#: src/scim_table_imengine_setup.cpp:2173
 msgid ""
 "If true then the first candidate phrase will be selected automatically when "
 "inputing the next key."
 msgstr ""
 
-#. Auto Wildcard
-#: ../src/scim_table_imengine_setup.cpp:2079
+#: src/scim_table_imengine_setup.cpp:2178
 msgid "Auto Wildcard:"
 msgstr "ਸਵੈ-ਵਾਇਲਡ-ਕਾਰਡ:"
 
-#: ../src/scim_table_imengine_setup.cpp:2097
+#: src/scim_table_imengine_setup.cpp:2186
 msgid ""
 "If true then a multi wildcard char will be appended to the end of the "
 "inputted key string when searching phrases."
 msgstr ""
 
-#. Auto Commit
-#: ../src/scim_table_imengine_setup.cpp:2108
+#: src/scim_table_imengine_setup.cpp:2191
 msgid "Auto Commit:"
 msgstr "ਸਵੈ-ਕਮਿਟ:"
 
-#: ../src/scim_table_imengine_setup.cpp:2126
+#: src/scim_table_imengine_setup.cpp:2199
 msgid ""
 "If true then the converted result string will be committed to client "
 "automatically."
 msgstr ""
 
-#. Auto Split
-#: ../src/scim_table_imengine_setup.cpp:2137
+#: src/scim_table_imengine_setup.cpp:2204
 msgid "Auto Split:"
 msgstr "ਸਵੈ-ਵੰਡੋ:"
 
-#: ../src/scim_table_imengine_setup.cpp:2155
+#: src/scim_table_imengine_setup.cpp:2212
 msgid ""
 "If true then the inputted key string will be split automatically when "
 "necessary."
 msgstr ""
 
-#. Discard Invalid Key
-#: ../src/scim_table_imengine_setup.cpp:2166
+#: src/scim_table_imengine_setup.cpp:2217
 msgid "Discard Invalid Key:"
 msgstr "ਗਲਤ ਕੁੰਜੀ ਅਣਡਿੱਠਾ:"
 
-#: ../src/scim_table_imengine_setup.cpp:2184
+#: src/scim_table_imengine_setup.cpp:2225
 msgid ""
 "If true then the invalid key will be discarded automatically.This option is "
 "only valid when Auto Select and Auto Commit is true."
 msgstr ""
 
-#. Dynamic Adjust
-#: ../src/scim_table_imengine_setup.cpp:2195
+#: src/scim_table_imengine_setup.cpp:2230
 msgid "Dynamic Adjust:"
 msgstr "ਸਫ਼ਰੀ ਅਨੁਕੂਲਣ:"
 
-#: ../src/scim_table_imengine_setup.cpp:2213
+#: src/scim_table_imengine_setup.cpp:2238
 msgid "If true then the phrases' frequencies will be adjusted dynamically."
 msgstr ""
 
-#. Auto Fill Preedit String
-#: ../src/scim_table_imengine_setup.cpp:2224
+#: src/scim_table_imengine_setup.cpp:2243
 msgid "Auto Fill Preedit Area:"
 msgstr "ਸਵੈ ਭਰਨ ਪਹਿਲਾਂ-ਸੋਧ ਖੇਤਰ:"
 
-#: ../src/scim_table_imengine_setup.cpp:2242
+#: src/scim_table_imengine_setup.cpp:2251
 msgid ""
 "If true then the preedit string will be filled up with the current candiate "
 "phrase automatically.This option is only valid when Auto Select is TRUE."
 msgstr ""
 
-#. Always Show Lookup
-#: ../src/scim_table_imengine_setup.cpp:2254
+#: src/scim_table_imengine_setup.cpp:2257
 msgid "Always Show Lookup Table:"
 msgstr "ਹਮੇਸ਼ਾ ਖੋਜ ਸਾਰਣੀ ਵੇਖਾਓ"
 
-#: ../src/scim_table_imengine_setup.cpp:2272
+#: src/scim_table_imengine_setup.cpp:2265
 msgid ""
 "If true then the lookup table will always be shown when any candidate phrase "
 "is available. Otherwise the lookup table will only be shown when necessary.\n"
@@ -752,67 +751,72 @@ msgid ""
 "true."
 msgstr ""
 
-#. Default full width punctuation
-#: ../src/scim_table_imengine_setup.cpp:2286
+#: src/scim_table_imengine_setup.cpp:2273
 msgid "Default Full Width Punct:"
 msgstr "ਮੂਲ ਪੂਰੀ ਚੌੜਾਈ ਵਿਰਾਮ ਚਿੰਨ:"
 
-#: ../src/scim_table_imengine_setup.cpp:2303
+#: src/scim_table_imengine_setup.cpp:2281
 #, fuzzy
 msgid "If true then full width punctuations will be inputted by default."
 msgstr "ਜੇਕਰ ਸਹੀ ਹੈ ਤਾਂ ਮੂਲ ਰੂਪ ਵਿੱਚ ਪੂਰੀ ਚੌੜਾਈ ਅੱਖਰ ਇੰਪੁੱਟ ਕੀਤੇ ਜਾਣਗੇ।"
 
-#. Default full width letter
-#: ../src/scim_table_imengine_setup.cpp:2313
+#: src/scim_table_imengine_setup.cpp:2285
 msgid "Default Full Width Letter:"
 msgstr "ਮੂਲ ਪੂਰੀ ਚੌੜਾਈ ਅੱਖਰ:"
 
-#: ../src/scim_table_imengine_setup.cpp:2330
+#: src/scim_table_imengine_setup.cpp:2293
 #, fuzzy
 msgid "If true then full width letters will be inputted by default."
 msgstr "ਜੇਕਰ ਸਹੀ ਹੈ ਤਾਂ ਮੂਲ ਰੂਪ ਵਿੱਚ ਪੂਰੀ ਚੌੜਾਈ ਅੱਖਰ ਇੰਪੁੱਟ ਕੀਤੇ ਜਾਣਗੇ।"
 
-#: ../src/scim_table_imengine_setup.cpp:2500
+#: src/scim_table_imengine_setup.cpp:2394
 msgid "Invalid icon file."
 msgstr "ਗਲਤ ਆਈਕਾਨ ਫਾਇਲ ਹੈ।"
 
-#: ../src/scim_table_imengine_setup.cpp:2505
+#: src/scim_table_imengine_setup.cpp:2399
 msgid "Invalid languages."
 msgstr "ਗਲਤ ਭਾਸ਼ਾਵਾਂ ਹਨ।"
 
-#: ../src/scim_table_imengine_setup.cpp:2510
+#: src/scim_table_imengine_setup.cpp:2404
 msgid "Invalid status prompt."
 msgstr "ਗਲਤ ਹਾਲਤ ਪਰਾਉਟ ਹੈ।"
 
-#: ../src/scim_table_imengine_setup.cpp:2518
+#: src/scim_table_imengine_setup.cpp:2414
+msgid "Invalid symbol. At most 4 characters."
+msgstr ""
+
+#: src/scim_table_imengine_setup.cpp:2423
 msgid "Invalid multi wildcard chars."
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:2530
+#: src/scim_table_imengine_setup.cpp:2435
 msgid "Invalid single wildcard chars."
 msgstr ""
 
-#: ../src/scim_table_imengine_setup.cpp:2538
+#: src/scim_table_imengine_setup.cpp:2443
 msgid "Invalid commit keys."
 msgstr "ਗਲਤ ਟਿੱਪਣੀ ਸਵਿੱਚਾਂ ਹਨ।"
 
-#: ../src/scim_table_imengine_setup.cpp:2543
+#: src/scim_table_imengine_setup.cpp:2448
 msgid "Invalid select keys."
 msgstr "ਗਲਤ ਚੋਣ ਸਵਿੱਚਾਂ ਹਨ।"
 
-#: ../src/scim_table_imengine_setup.cpp:2548
+#: src/scim_table_imengine_setup.cpp:2453
 msgid "Invalid page up keys."
 msgstr "ਗਲਤ ਸਫ਼ਾ ਉੱਤੇ ਸਵਿੱਚ ਹੈ।"
 
-#: ../src/scim_table_imengine_setup.cpp:2553
+#: src/scim_table_imengine_setup.cpp:2458
 msgid "Invalid page down keys."
 msgstr "ਗਲਤ ਸਫ਼ਾ ਹੇਠਾਂ ਸਵਿੱਚਾਂ ਹਨ।"
 
-#: ../src/scim_table_imengine_setup.cpp:2559
+#: src/scim_table_imengine_setup.cpp:2464
 msgid "Invalid max key length."
 msgstr "ਗਲਤ ਵੱਧੋ-ਵੱਧ ਸਵਿੱਚ ਲੰਬਾਈ ਹੈ।"
 
-#: ../src/scim_table_imengine_setup.cpp:2759
+#: src/scim_table_imengine_setup.cpp:2567
 #, c-format
 msgid "Failed to save table %s!"
 msgstr "ਸਾਰਣੀ %s ਨੂੰ ਸੰਭਾਲਣ ਵਿੱਚ ਅਸਫ਼ਲ ਹੈ!"
+
+#~ msgid "Full/Half Letter"
+#~ msgstr "ਪੂਰਾ/ਅੱਧੇ ਅੱਖਰ"
