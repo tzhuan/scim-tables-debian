@@ -1,3 +1,31 @@
+scim-tables (1.0.0-1) UNRELEASED; urgency=medium
+
+  * New upstream release.
+    - Built against scim 1.5.0; the table setup UI is ported to GTK 4.
+    - Tables reload when changed on disk, and saves are atomic.
+    - Add the Indonesian tables to scim-tables-additional.
+    - The mode switch (Shift) hotkey is configurable in the table setup
+      (Closes: #335040).
+    - The Remington and Tamil99 Indic tables are included
+      (Closes: #424841).
+    - ZhuYin and ZhuYin-Big list common characters first again
+      (Closes: #449060).
+  * Build-depend on libscim-dev (>= 1.5.0), and make scim-modules-table
+    depend on scim (>= 1.5.0), whose module directory it installs into.
+  * Drop scim_table_imengine_setup.cpp.patch: the setup UI was rewritten.
+  * Drop the unused sharutils build dependency.
+  * Remove Rolf Leggewie from Uploaders, who has retired (Closes: #1136453).
+  * Acknowledge the NMUs.
+
+ -- Tz-Huan Huang <tzhuan@gmail.com>  Wed, 23 Dec 2026 00:40:00 +0900
+
+scim-tables (0.5.14-2.3) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * Fix FTBFS with gettext 0.26. (Closes: #1126982)
+
+ -- Adrian Bunk <bunk@debian.org>  Sat, 06 Jun 2026 16:07:00 +0300
+
 scim-tables (0.5.14-2.2) unstable; urgency=medium
 
   * Non-maintainer upload.

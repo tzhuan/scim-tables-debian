@@ -3,15 +3,13 @@ Standards-Version: 4.7.3
 Maintainer: Tz-Huan Huang <tzhuan@gmail.com>
 Uploaders:
  Toni Mueller <toni@debian.org>,
- Rolf Leggewie <foss@rolf.leggewie.biz>,
 Section: utils
 Build-Depends:
  debhelper-compat (= 13),
  pkgconf,
  gettext,
  intltool,
- libscim-dev,
- sharutils,
+ libscim-dev (>= 1.5.0),
 Vcs-Browser: https://salsa.debian.org/input-method-team/scim-tables
 Vcs-Git: https://salsa.debian.org/input-method-team/scim-tables.git
 Homepage: https://github.com/scim-im/scim-tables
@@ -19,7 +17,7 @@ Homepage: https://github.com/scim-im/scim-tables
 Package: scim-modules-table
 Architecture: any
 Depends:
- scim,
+ scim (>= 1.5.0),
  ${shlibs:Depends},
  ${misc:Depends},
 Recommends:
@@ -113,9 +111,10 @@ Description: miscellaneous input method data tables for SCIM platform
  .
  This package contains SCIM input method data tables for non-CJK languages.
  The currently supported languages are Amharic, Arabic, Nepali, Russian, Thai,
- Ukrainian, Vietnamese, and several Indic languages (Bengali, Gujarati, Hindi,
- Kannada, Malayalam, Punjabi, Tamil and Telugu).  It also provides support for
- X-SAMPA and LaTeX style input.
+ Ukrainian, Vietnamese, several Indic languages (Bengali, Gujarati, Hindi,
+ Kannada, Malayalam, Punjabi, Tamil and Telugu), and the traditional scripts
+ of Indonesia (Balinese, Batak, Javanese, Buginese, Rejang and Sundanese).  It
+ also provides support for X-SAMPA and LaTeX style input.
  .
  Note many table-based input methods provided in this package are very
  primitive, and probably doesn't fit native speakers' need.  Users
