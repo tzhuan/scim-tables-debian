@@ -1,4 +1,4 @@
-scim-tables (1.0.0-1) UNRELEASED; urgency=medium
+scim-tables (1.0.1-1) UNRELEASED; urgency=medium
 
   * New upstream release.
     - Built against scim 1.5.0; the table setup UI is ported to GTK 4.
@@ -17,7 +17,7 @@ scim-tables (1.0.0-1) UNRELEASED; urgency=medium
   * Remove Rolf Leggewie from Uploaders, who has retired (Closes: #1136453).
   * Acknowledge the NMUs.
 
- -- Tz-Huan Huang <tzhuan@gmail.com>  Wed, 23 Dec 2026 00:40:00 +0900
+ -- Tz-Huan Huang <tzhuan@gmail.com>  Thu, 24 Dec 2026 00:18:42 +0900
 
 scim-tables (0.5.14-2.3) unstable; urgency=medium
 
