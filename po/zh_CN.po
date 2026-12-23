@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: zh_CN\n"
 "Report-Msgid-Bugs-To: https://github.com/scim-im/scim-tables\n"
-"POT-Creation-Date: 2026-12-22 23:04+0900\n"
+"POT-Creation-Date: 2026-12-24 00:16+0900\n"
 "PO-Revision-Date: 2004-06-20 14:57+0800\n"
 "Last-Translator: James Su <suzhe@tsinghua.org.cn>\n"
 "Language-Team: Simplified Chinese <zh@li.org>\n"
@@ -310,11 +310,11 @@ msgid ""
 "to edit it."
 msgstr "用以删除选中词语的按键. 点击右边的按钮进行编辑."
 
-#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1981
+#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1983
 msgid "_Cancel"
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1982
+#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1984
 msgid "_OK"
 msgstr ""
 
@@ -443,328 +443,328 @@ msgstr "键盘"
 msgid "Table Management"
 msgstr "码表管理"
 
-#: src/scim_table_imengine_setup.cpp:1154
+#: src/scim_table_imengine_setup.cpp:1156
 msgid "Select an icon file"
 msgstr "选择一个图标文件"
 
-#: src/scim_table_imengine_setup.cpp:1285
+#: src/scim_table_imengine_setup.cpp:1287
 msgid "User"
 msgstr "用户"
 
-#: src/scim_table_imengine_setup.cpp:1285
+#: src/scim_table_imengine_setup.cpp:1287
 msgid "System"
 msgstr "系统"
 
-#: src/scim_table_imengine_setup.cpp:1464
+#: src/scim_table_imengine_setup.cpp:1466
 #, c-format
 msgid "Failed to install the table to %s!"
 msgstr "将码表安装到 %s 失败!"
 
-#: src/scim_table_imengine_setup.cpp:1505
+#: src/scim_table_imengine_setup.cpp:1507
 msgid ""
 "Failed to install the table! A table with the same file name was already "
 "installed."
 msgstr "码表安装失败! 一个有相同文件名的码表已经被安装."
 
-#: src/scim_table_imengine_setup.cpp:1512
+#: src/scim_table_imengine_setup.cpp:1514
 msgid ""
 "A table with the same file name was already installed. Do you want to "
 "overwrite it?"
 msgstr "一个有相同文件名的码表已经被安装. 你想覆盖它么?"
 
-#: src/scim_table_imengine_setup.cpp:1560
+#: src/scim_table_imengine_setup.cpp:1562
 msgid ""
 "Failed to install the table! Another version of this table was already "
 "installed."
 msgstr "码表安装失败! 这个码表的另外一个版本已经被安装过了."
 
-#: src/scim_table_imengine_setup.cpp:1567
+#: src/scim_table_imengine_setup.cpp:1569
 msgid ""
 "Another version of this table was already installed. Do you want to replace "
 "it with the new one?"
 msgstr "已经安装了这个码表的另外一个版本. 你想用新码表替换原来那个么?"
 
-#: src/scim_table_imengine_setup.cpp:1611
+#: src/scim_table_imengine_setup.cpp:1613
 msgid "Failed to install the table! It's already in table file directory."
 msgstr "码表安装失败! 它已经被安装到码表目录中了."
 
-#: src/scim_table_imengine_setup.cpp:1624
+#: src/scim_table_imengine_setup.cpp:1626
 msgid "Failed to load the table file!"
 msgstr "无法调入码表文件!"
 
-#: src/scim_table_imengine_setup.cpp:1645
+#: src/scim_table_imengine_setup.cpp:1647
 msgid "Please select the table file to be installed."
 msgstr "请选择要安装的码表文件."
 
-#: src/scim_table_imengine_setup.cpp:1666
+#: src/scim_table_imengine_setup.cpp:1668
 msgid "Failed to delete the table file!"
 msgstr "码表文件删除失败!"
 
-#: src/scim_table_imengine_setup.cpp:1697
+#: src/scim_table_imengine_setup.cpp:1699
 #, c-format
 msgid "Can not delete the file %s!"
 msgstr "无法删除文件 %s!"
 
-#: src/scim_table_imengine_setup.cpp:1708
+#: src/scim_table_imengine_setup.cpp:1710
 msgid "Are you sure to delete this table file?"
 msgstr "你确认删除这个码表文件?"
 
-#: src/scim_table_imengine_setup.cpp:1718
-#: src/scim_table_imengine_setup.cpp:2153
-#: src/scim_table_imengine_setup.cpp:2166
-#: src/scim_table_imengine_setup.cpp:2179
-#: src/scim_table_imengine_setup.cpp:2192
-#: src/scim_table_imengine_setup.cpp:2205
-#: src/scim_table_imengine_setup.cpp:2218
-#: src/scim_table_imengine_setup.cpp:2231
-#: src/scim_table_imengine_setup.cpp:2244
-#: src/scim_table_imengine_setup.cpp:2258
-#: src/scim_table_imengine_setup.cpp:2274
-#: src/scim_table_imengine_setup.cpp:2286
+#: src/scim_table_imengine_setup.cpp:1720
+#: src/scim_table_imengine_setup.cpp:2155
+#: src/scim_table_imengine_setup.cpp:2168
+#: src/scim_table_imengine_setup.cpp:2181
+#: src/scim_table_imengine_setup.cpp:2194
+#: src/scim_table_imengine_setup.cpp:2207
+#: src/scim_table_imengine_setup.cpp:2220
+#: src/scim_table_imengine_setup.cpp:2233
+#: src/scim_table_imengine_setup.cpp:2246
+#: src/scim_table_imengine_setup.cpp:2260
+#: src/scim_table_imengine_setup.cpp:2276
+#: src/scim_table_imengine_setup.cpp:2288
 msgid "True"
 msgstr "真"
 
-#: src/scim_table_imengine_setup.cpp:1720
+#: src/scim_table_imengine_setup.cpp:1722
 msgid "False"
 msgstr "假"
 
-#: src/scim_table_imengine_setup.cpp:1946
+#: src/scim_table_imengine_setup.cpp:1948
 msgid "Split Keys:"
 msgstr "分隔键:"
 
-#: src/scim_table_imengine_setup.cpp:1947
+#: src/scim_table_imengine_setup.cpp:1949
 msgid "The key strokes to split inputted string."
 msgstr "用于分隔输入字符串的按键."
 
-#: src/scim_table_imengine_setup.cpp:1949
+#: src/scim_table_imengine_setup.cpp:1951
 msgid "Commit Keys:"
 msgstr "提交键:"
 
-#: src/scim_table_imengine_setup.cpp:1950
+#: src/scim_table_imengine_setup.cpp:1952
 msgid "The key strokes to commit converted result to client."
 msgstr "用于将转换结果提交给客户程序的按键."
 
-#: src/scim_table_imengine_setup.cpp:1952
+#: src/scim_table_imengine_setup.cpp:1954
 msgid "Forward Keys:"
 msgstr "转发键:"
 
-#: src/scim_table_imengine_setup.cpp:1953
+#: src/scim_table_imengine_setup.cpp:1955
 msgid "The key strokes to forward inputted string to client."
 msgstr "用于将已输入的字符串转发给客户程序的按键."
 
-#: src/scim_table_imengine_setup.cpp:1955
+#: src/scim_table_imengine_setup.cpp:1957
 msgid "Select Keys:"
 msgstr "选择键:"
 
-#: src/scim_table_imengine_setup.cpp:1956
+#: src/scim_table_imengine_setup.cpp:1958
 msgid "The key strokes to select candidate phrases in lookup table."
 msgstr "在候选词表中选择候选词的按键."
 
-#: src/scim_table_imengine_setup.cpp:1958
+#: src/scim_table_imengine_setup.cpp:1960
 msgid "Page Up Keys:"
 msgstr "向上翻页键:"
 
-#: src/scim_table_imengine_setup.cpp:1959
+#: src/scim_table_imengine_setup.cpp:1961
 msgid "The lookup table page up keys"
 msgstr "候选词表向上翻页键"
 
-#: src/scim_table_imengine_setup.cpp:1961
+#: src/scim_table_imengine_setup.cpp:1963
 msgid "Page Down Keys:"
 msgstr "向下翻页键:"
 
-#: src/scim_table_imengine_setup.cpp:1962
+#: src/scim_table_imengine_setup.cpp:1964
 msgid "The lookup table page down keys"
 msgstr "候选词表向下翻页键"
 
-#: src/scim_table_imengine_setup.cpp:1978
+#: src/scim_table_imengine_setup.cpp:1980
 msgid "Table Properties"
 msgstr "码表属性"
 
-#: src/scim_table_imengine_setup.cpp:1998
+#: src/scim_table_imengine_setup.cpp:2000
 msgid "Name:"
 msgstr "名称:"
 
-#: src/scim_table_imengine_setup.cpp:2003
+#: src/scim_table_imengine_setup.cpp:2005
 msgid "The name of this table."
 msgstr "这个码表的名称."
 
-#: src/scim_table_imengine_setup.cpp:2007
+#: src/scim_table_imengine_setup.cpp:2009
 msgid "Author:"
 msgstr "作者:"
 
-#: src/scim_table_imengine_setup.cpp:2012
+#: src/scim_table_imengine_setup.cpp:2014
 msgid "The author of this table."
 msgstr "这个码表的作者."
 
-#: src/scim_table_imengine_setup.cpp:2016
+#: src/scim_table_imengine_setup.cpp:2018
 msgid "UUID:"
 msgstr "唯一号:"
 
-#: src/scim_table_imengine_setup.cpp:2021
+#: src/scim_table_imengine_setup.cpp:2023
 msgid "The unique ID of this table."
 msgstr "这个码表的唯一号."
 
-#: src/scim_table_imengine_setup.cpp:2025
+#: src/scim_table_imengine_setup.cpp:2027
 msgid "Serial Number:"
 msgstr "系列号:"
 
-#: src/scim_table_imengine_setup.cpp:2030
+#: src/scim_table_imengine_setup.cpp:2032
 msgid "The serial number of this table."
 msgstr "这个码表的系列号."
 
-#: src/scim_table_imengine_setup.cpp:2034
+#: src/scim_table_imengine_setup.cpp:2036
 msgid "Icon File:"
 msgstr "图标文件:"
 
-#: src/scim_table_imengine_setup.cpp:2044
+#: src/scim_table_imengine_setup.cpp:2046
 msgid "Browse"
 msgstr "浏览"
 
-#: src/scim_table_imengine_setup.cpp:2051
+#: src/scim_table_imengine_setup.cpp:2053
 msgid "The icon file of this table."
 msgstr "这个码表的图标文件."
 
-#: src/scim_table_imengine_setup.cpp:2055
+#: src/scim_table_imengine_setup.cpp:2057
 msgid "Supported Languages:"
 msgstr "支持的语言:"
 
-#: src/scim_table_imengine_setup.cpp:2060
+#: src/scim_table_imengine_setup.cpp:2062
 msgid "The languages supported by this table."
 msgstr "这个码表支持的语言."
 
-#: src/scim_table_imengine_setup.cpp:2064
+#: src/scim_table_imengine_setup.cpp:2066
 msgid "Status Prompt:"
 msgstr "状态提示:"
 
-#: src/scim_table_imengine_setup.cpp:2069
+#: src/scim_table_imengine_setup.cpp:2071
 msgid "A prompt string to be shown in status area."
 msgstr "要显示在状态区中的提示字符串."
 
-#: src/scim_table_imengine_setup.cpp:2073
+#: src/scim_table_imengine_setup.cpp:2075
 msgid "Symbol:"
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:2080
+#: src/scim_table_imengine_setup.cpp:2082
 msgid ""
 "A few characters identifying this table, drawn as text where an icon cannot "
 "follow the theme's colours, such as a tray item. Defaults to the first "
 "character of the name."
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:2086
+#: src/scim_table_imengine_setup.cpp:2088
 msgid "Valid Input Chars:"
 msgstr "合法的输入字符:"
 
-#: src/scim_table_imengine_setup.cpp:2091
+#: src/scim_table_imengine_setup.cpp:2093
 msgid "The valid input chars of this table."
 msgstr "这个码表的合法的输入字符."
 
-#: src/scim_table_imengine_setup.cpp:2095
+#: src/scim_table_imengine_setup.cpp:2097
 msgid "Multi Wildcard Char:"
 msgstr "多重扩展字符:"
 
-#: src/scim_table_imengine_setup.cpp:2101
+#: src/scim_table_imengine_setup.cpp:2103
 msgid ""
 "The multi wildcard chars of this table. These chars can be used to match one "
 "or more arbitrary chars."
 msgstr "这个码表的多重扩展字符. 这些字符可以用来匹配一个或多个任意字符."
 
-#: src/scim_table_imengine_setup.cpp:2106
+#: src/scim_table_imengine_setup.cpp:2108
 msgid "Single Wildcard Char:"
 msgstr "单一扩展字符:"
 
-#: src/scim_table_imengine_setup.cpp:2112
+#: src/scim_table_imengine_setup.cpp:2114
 msgid ""
 "The single wildcard chars of this table.These chars can be used to match one "
 "arbitrary char."
 msgstr "这个码表的单一扩展字符. 这些字符可以用于匹配一个任意字符."
 
-#: src/scim_table_imengine_setup.cpp:2129
+#: src/scim_table_imengine_setup.cpp:2131
 msgid "..."
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:2142
+#: src/scim_table_imengine_setup.cpp:2144
 msgid "Max Key Length:"
 msgstr "最大键长度:"
 
-#: src/scim_table_imengine_setup.cpp:2148
+#: src/scim_table_imengine_setup.cpp:2150
 msgid "The maxmium length of key strings."
 msgstr "键串的最大长度."
 
-#: src/scim_table_imengine_setup.cpp:2152
+#: src/scim_table_imengine_setup.cpp:2154
 msgid "Show Key Prompt:"
 msgstr "显示键提示:"
 
-#: src/scim_table_imengine_setup.cpp:2160
+#: src/scim_table_imengine_setup.cpp:2162
 msgid "If true then the key prompts will be shown instead of the raw keys."
 msgstr "如果选中这个选项, 则显式键的提示而不是原始的键."
 
-#: src/scim_table_imengine_setup.cpp:2165
+#: src/scim_table_imengine_setup.cpp:2167
 msgid "Auto Select:"
 msgstr "自动选择:"
 
-#: src/scim_table_imengine_setup.cpp:2173
+#: src/scim_table_imengine_setup.cpp:2175
 msgid ""
 "If true then the first candidate phrase will be selected automatically when "
 "inputing the next key."
 msgstr "如果为真, 则在输入下一个键的时候, 第一个候选词将被自动选择."
 
-#: src/scim_table_imengine_setup.cpp:2178
+#: src/scim_table_imengine_setup.cpp:2180
 msgid "Auto Wildcard:"
 msgstr "自动扩展:"
 
-#: src/scim_table_imengine_setup.cpp:2186
+#: src/scim_table_imengine_setup.cpp:2188
 #, fuzzy
 msgid ""
 "If true then a multi wildcard char will be appended to the end of the "
 "inputted key string when searching phrases."
 msgstr "如果为真, 则会在搜索词语的时候, 在已输入的键串后附加一个多重扩展字符."
 
-#: src/scim_table_imengine_setup.cpp:2191
+#: src/scim_table_imengine_setup.cpp:2193
 msgid "Auto Commit:"
 msgstr "自动提交:"
 
-#: src/scim_table_imengine_setup.cpp:2199
+#: src/scim_table_imengine_setup.cpp:2201
 msgid ""
 "If true then the converted result string will be committed to client "
 "automatically."
 msgstr "如果为真, 则转换结果字符串将被自动提交到客户程序."
 
-#: src/scim_table_imengine_setup.cpp:2204
+#: src/scim_table_imengine_setup.cpp:2206
 msgid "Auto Split:"
 msgstr "自动分隔:"
 
-#: src/scim_table_imengine_setup.cpp:2212
+#: src/scim_table_imengine_setup.cpp:2214
 #, fuzzy
 msgid ""
 "If true then the inputted key string will be split automatically when "
 "necessary."
 msgstr "如果为真, 则当有需要的时候, 自动分隔输入的键串."
 
-#: src/scim_table_imengine_setup.cpp:2217
+#: src/scim_table_imengine_setup.cpp:2219
 msgid "Discard Invalid Key:"
 msgstr "丢弃无效键:"
 
-#: src/scim_table_imengine_setup.cpp:2225
+#: src/scim_table_imengine_setup.cpp:2227
 msgid ""
 "If true then the invalid key will be discarded automatically.This option is "
 "only valid when Auto Select and Auto Commit is true."
 msgstr ""
 "如果为真, 则无效键将被自动丢弃. 此选项仅在自动选择和自动提交选项开启时有效."
 
-#: src/scim_table_imengine_setup.cpp:2230
+#: src/scim_table_imengine_setup.cpp:2232
 msgid "Dynamic Adjust:"
 msgstr "动态调整:"
 
-#: src/scim_table_imengine_setup.cpp:2238
+#: src/scim_table_imengine_setup.cpp:2240
 msgid "If true then the phrases' frequencies will be adjusted dynamically."
 msgstr "如果为真, 则会动态调整词语的频率信息."
 
-#: src/scim_table_imengine_setup.cpp:2243
+#: src/scim_table_imengine_setup.cpp:2245
 msgid "Auto Fill Preedit Area:"
 msgstr "自动填充预编辑区:"
 
-#: src/scim_table_imengine_setup.cpp:2251
+#: src/scim_table_imengine_setup.cpp:2253
 msgid ""
 "If true then the preedit string will be filled up with the current candiate "
 "phrase automatically.This option is only valid when Auto Select is TRUE."
@@ -772,11 +772,11 @@ msgstr ""
 "如果为真, 则预编辑字符串将自动被当前候选词填充. 此选项仅在自动选择选项开启时"
 "有效."
 
-#: src/scim_table_imengine_setup.cpp:2257
+#: src/scim_table_imengine_setup.cpp:2259
 msgid "Always Show Lookup Table:"
 msgstr "一直显示候选词表:"
 
-#: src/scim_table_imengine_setup.cpp:2265
+#: src/scim_table_imengine_setup.cpp:2267
 msgid ""
 "If true then the lookup table will always be shown when any candidate phrase "
 "is available. Otherwise the lookup table will only be shown when necessary.\n"
@@ -787,67 +787,67 @@ msgstr ""
 "显示.\n"
 "如果自动填充为假, 则该选项不起作用, 该值将永远为真."
 
-#: src/scim_table_imengine_setup.cpp:2273
+#: src/scim_table_imengine_setup.cpp:2275
 msgid "Default Full Width Punct:"
 msgstr "缺省全角标点:"
 
-#: src/scim_table_imengine_setup.cpp:2281
+#: src/scim_table_imengine_setup.cpp:2283
 msgid "If true then full width punctuations will be inputted by default."
 msgstr "如果为真, 则在缺省状态下输入全角标点."
 
-#: src/scim_table_imengine_setup.cpp:2285
+#: src/scim_table_imengine_setup.cpp:2287
 msgid "Default Full Width Letter:"
 msgstr "缺省全角字母:"
 
-#: src/scim_table_imengine_setup.cpp:2293
+#: src/scim_table_imengine_setup.cpp:2295
 msgid "If true then full width letters will be inputted by default."
 msgstr "如果为真, 则在缺省状态下输入全角字符."
 
-#: src/scim_table_imengine_setup.cpp:2394
+#: src/scim_table_imengine_setup.cpp:2396
 msgid "Invalid icon file."
 msgstr "无效的图标文件."
 
-#: src/scim_table_imengine_setup.cpp:2399
+#: src/scim_table_imengine_setup.cpp:2401
 msgid "Invalid languages."
 msgstr "无效的语言."
 
-#: src/scim_table_imengine_setup.cpp:2404
+#: src/scim_table_imengine_setup.cpp:2406
 msgid "Invalid status prompt."
 msgstr "无效的状态提示."
 
-#: src/scim_table_imengine_setup.cpp:2414
+#: src/scim_table_imengine_setup.cpp:2416
 msgid "Invalid symbol. At most 4 characters."
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:2423
+#: src/scim_table_imengine_setup.cpp:2425
 msgid "Invalid multi wildcard chars."
 msgstr "无效的多重扩展字符."
 
-#: src/scim_table_imengine_setup.cpp:2435
+#: src/scim_table_imengine_setup.cpp:2437
 msgid "Invalid single wildcard chars."
 msgstr "无效的单一扩展字符."
 
-#: src/scim_table_imengine_setup.cpp:2443
+#: src/scim_table_imengine_setup.cpp:2445
 msgid "Invalid commit keys."
 msgstr "无效的提交键."
 
-#: src/scim_table_imengine_setup.cpp:2448
+#: src/scim_table_imengine_setup.cpp:2450
 msgid "Invalid select keys."
 msgstr "无效的选择键."
 
-#: src/scim_table_imengine_setup.cpp:2453
+#: src/scim_table_imengine_setup.cpp:2455
 msgid "Invalid page up keys."
 msgstr "无效的向上翻页键."
 
-#: src/scim_table_imengine_setup.cpp:2458
+#: src/scim_table_imengine_setup.cpp:2460
 msgid "Invalid page down keys."
 msgstr "无效的向下翻页键."
 
-#: src/scim_table_imengine_setup.cpp:2464
+#: src/scim_table_imengine_setup.cpp:2466
 msgid "Invalid max key length."
 msgstr "无效的最大键长度."
 
-#: src/scim_table_imengine_setup.cpp:2567
+#: src/scim_table_imengine_setup.cpp:2569
 #, c-format
 msgid "Failed to save table %s!"
 msgstr "保存码表 %s 失败!"

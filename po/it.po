@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: scim-tables\n"
 "Report-Msgid-Bugs-To: https://github.com/scim-im/scim-tables\n"
-"POT-Creation-Date: 2026-12-22 23:04+0900\n"
+"POT-Creation-Date: 2026-12-24 00:16+0900\n"
 "PO-Revision-Date: 2005-06-03 08:30+0200\n"
 "Last-Translator: Federico Zenith <zenith@chemeng.ntnu.no>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -344,11 +344,11 @@ msgstr ""
 "Le combinazioni di tasti per eliminare una frase selezionata. Fai clic sul "
 "pulsante a destra per cambiarle."
 
-#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1981
+#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1983
 msgid "_Cancel"
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1982
+#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1984
 msgid "_OK"
 msgstr ""
 
@@ -487,24 +487,24 @@ msgstr "Tastiera"
 msgid "Table Management"
 msgstr "Gestione delle tabelle"
 
-#: src/scim_table_imengine_setup.cpp:1154
+#: src/scim_table_imengine_setup.cpp:1156
 msgid "Select an icon file"
 msgstr "Seleziona un file icone"
 
-#: src/scim_table_imengine_setup.cpp:1285
+#: src/scim_table_imengine_setup.cpp:1287
 msgid "User"
 msgstr "Utente"
 
-#: src/scim_table_imengine_setup.cpp:1285
+#: src/scim_table_imengine_setup.cpp:1287
 msgid "System"
 msgstr "Sistema"
 
-#: src/scim_table_imengine_setup.cpp:1464
+#: src/scim_table_imengine_setup.cpp:1466
 #, c-format
 msgid "Failed to install the table to %s!"
 msgstr "Installazione della tabella in %s non riuscita."
 
-#: src/scim_table_imengine_setup.cpp:1505
+#: src/scim_table_imengine_setup.cpp:1507
 msgid ""
 "Failed to install the table! A table with the same file name was already "
 "installed."
@@ -512,7 +512,7 @@ msgstr ""
 "Installazione della tabella non riuscita. Una tabella con lo stesso nome del "
 "file era già installata."
 
-#: src/scim_table_imengine_setup.cpp:1512
+#: src/scim_table_imengine_setup.cpp:1514
 msgid ""
 "A table with the same file name was already installed. Do you want to "
 "overwrite it?"
@@ -520,7 +520,7 @@ msgstr ""
 "Una tabella con lo stesso nome del file era già installata. Vuoi "
 "sovrascriverla?"
 
-#: src/scim_table_imengine_setup.cpp:1560
+#: src/scim_table_imengine_setup.cpp:1562
 msgid ""
 "Failed to install the table! Another version of this table was already "
 "installed."
@@ -528,7 +528,7 @@ msgstr ""
 "Installazione della tabella non riuscita. Un'altra versione di questa "
 "tabella era già installata."
 
-#: src/scim_table_imengine_setup.cpp:1567
+#: src/scim_table_imengine_setup.cpp:1569
 msgid ""
 "Another version of this table was already installed. Do you want to replace "
 "it with the new one?"
@@ -536,189 +536,189 @@ msgstr ""
 "Un'altra versione di questa tabella era già installata. Vuoi sostituirla con "
 "la nuova?"
 
-#: src/scim_table_imengine_setup.cpp:1611
+#: src/scim_table_imengine_setup.cpp:1613
 msgid "Failed to install the table! It's already in table file directory."
 msgstr ""
 "Installazione della tabella non riuscita. È già nella cartella dei file "
 "tabella."
 
-#: src/scim_table_imengine_setup.cpp:1624
+#: src/scim_table_imengine_setup.cpp:1626
 msgid "Failed to load the table file!"
 msgstr "Caricamento del file tabella non riuscito."
 
-#: src/scim_table_imengine_setup.cpp:1645
+#: src/scim_table_imengine_setup.cpp:1647
 msgid "Please select the table file to be installed."
 msgstr "Per piacere seleziona il file tabella da installare."
 
-#: src/scim_table_imengine_setup.cpp:1666
+#: src/scim_table_imengine_setup.cpp:1668
 msgid "Failed to delete the table file!"
 msgstr "Eliminazione del file tabella non riuscita."
 
-#: src/scim_table_imengine_setup.cpp:1697
+#: src/scim_table_imengine_setup.cpp:1699
 #, c-format
 msgid "Can not delete the file %s!"
 msgstr "Impossibile eliminare il file %s."
 
-#: src/scim_table_imengine_setup.cpp:1708
+#: src/scim_table_imengine_setup.cpp:1710
 msgid "Are you sure to delete this table file?"
 msgstr "Sei sicuro di voler eliminare questo file tabella?"
 
-#: src/scim_table_imengine_setup.cpp:1718
-#: src/scim_table_imengine_setup.cpp:2153
-#: src/scim_table_imengine_setup.cpp:2166
-#: src/scim_table_imengine_setup.cpp:2179
-#: src/scim_table_imengine_setup.cpp:2192
-#: src/scim_table_imengine_setup.cpp:2205
-#: src/scim_table_imengine_setup.cpp:2218
-#: src/scim_table_imengine_setup.cpp:2231
-#: src/scim_table_imengine_setup.cpp:2244
-#: src/scim_table_imengine_setup.cpp:2258
-#: src/scim_table_imengine_setup.cpp:2274
-#: src/scim_table_imengine_setup.cpp:2286
+#: src/scim_table_imengine_setup.cpp:1720
+#: src/scim_table_imengine_setup.cpp:2155
+#: src/scim_table_imengine_setup.cpp:2168
+#: src/scim_table_imengine_setup.cpp:2181
+#: src/scim_table_imengine_setup.cpp:2194
+#: src/scim_table_imengine_setup.cpp:2207
+#: src/scim_table_imengine_setup.cpp:2220
+#: src/scim_table_imengine_setup.cpp:2233
+#: src/scim_table_imengine_setup.cpp:2246
+#: src/scim_table_imengine_setup.cpp:2260
+#: src/scim_table_imengine_setup.cpp:2276
+#: src/scim_table_imengine_setup.cpp:2288
 msgid "True"
 msgstr "Vero"
 
-#: src/scim_table_imengine_setup.cpp:1720
+#: src/scim_table_imengine_setup.cpp:1722
 msgid "False"
 msgstr "Falso"
 
-#: src/scim_table_imengine_setup.cpp:1946
+#: src/scim_table_imengine_setup.cpp:1948
 msgid "Split Keys:"
 msgstr "Tasti di divisione:"
 
-#: src/scim_table_imengine_setup.cpp:1947
+#: src/scim_table_imengine_setup.cpp:1949
 msgid "The key strokes to split inputted string."
 msgstr "I tasti per dividere la stringa inserita."
 
-#: src/scim_table_imengine_setup.cpp:1949
+#: src/scim_table_imengine_setup.cpp:1951
 msgid "Commit Keys:"
 msgstr "Tasti di consegna:"
 
-#: src/scim_table_imengine_setup.cpp:1950
+#: src/scim_table_imengine_setup.cpp:1952
 msgid "The key strokes to commit converted result to client."
 msgstr "I tasti per consegnare il risultato convertito al client."
 
-#: src/scim_table_imengine_setup.cpp:1952
+#: src/scim_table_imengine_setup.cpp:1954
 msgid "Forward Keys:"
 msgstr "Tasti di inoltro:"
 
-#: src/scim_table_imengine_setup.cpp:1953
+#: src/scim_table_imengine_setup.cpp:1955
 msgid "The key strokes to forward inputted string to client."
 msgstr "I tasti per inoltrare la stringa inserita al client."
 
-#: src/scim_table_imengine_setup.cpp:1955
+#: src/scim_table_imengine_setup.cpp:1957
 msgid "Select Keys:"
 msgstr "Tasti di selezione:"
 
-#: src/scim_table_imengine_setup.cpp:1956
+#: src/scim_table_imengine_setup.cpp:1958
 msgid "The key strokes to select candidate phrases in lookup table."
 msgstr ""
 "I tasti per selezionare delle frasi candidate nella tabella di riferimento."
 
-#: src/scim_table_imengine_setup.cpp:1958
+#: src/scim_table_imengine_setup.cpp:1960
 msgid "Page Up Keys:"
 msgstr "Tasti pagina su:"
 
-#: src/scim_table_imengine_setup.cpp:1959
+#: src/scim_table_imengine_setup.cpp:1961
 msgid "The lookup table page up keys"
 msgstr "I tasti pagina su della tabella di riferimento"
 
-#: src/scim_table_imengine_setup.cpp:1961
+#: src/scim_table_imengine_setup.cpp:1963
 msgid "Page Down Keys:"
 msgstr "Tasti pagina giù:"
 
-#: src/scim_table_imengine_setup.cpp:1962
+#: src/scim_table_imengine_setup.cpp:1964
 msgid "The lookup table page down keys"
 msgstr "I tasti pagina giù della tabella di riferimento"
 
-#: src/scim_table_imengine_setup.cpp:1978
+#: src/scim_table_imengine_setup.cpp:1980
 msgid "Table Properties"
 msgstr "Proprietà della tabella"
 
-#: src/scim_table_imengine_setup.cpp:1998
+#: src/scim_table_imengine_setup.cpp:2000
 msgid "Name:"
 msgstr "Nome:"
 
-#: src/scim_table_imengine_setup.cpp:2003
+#: src/scim_table_imengine_setup.cpp:2005
 msgid "The name of this table."
 msgstr "Il nome di questa tabella."
 
-#: src/scim_table_imengine_setup.cpp:2007
+#: src/scim_table_imengine_setup.cpp:2009
 msgid "Author:"
 msgstr "Autore:"
 
-#: src/scim_table_imengine_setup.cpp:2012
+#: src/scim_table_imengine_setup.cpp:2014
 msgid "The author of this table."
 msgstr "L'autore di questa tabella."
 
-#: src/scim_table_imengine_setup.cpp:2016
+#: src/scim_table_imengine_setup.cpp:2018
 msgid "UUID:"
 msgstr "UUID:"
 
-#: src/scim_table_imengine_setup.cpp:2021
+#: src/scim_table_imengine_setup.cpp:2023
 msgid "The unique ID of this table."
 msgstr "L'ID univoca di questa tabella."
 
-#: src/scim_table_imengine_setup.cpp:2025
+#: src/scim_table_imengine_setup.cpp:2027
 msgid "Serial Number:"
 msgstr "Numero seriale:"
 
-#: src/scim_table_imengine_setup.cpp:2030
+#: src/scim_table_imengine_setup.cpp:2032
 msgid "The serial number of this table."
 msgstr "Il numero seriale di questa tabella."
 
-#: src/scim_table_imengine_setup.cpp:2034
+#: src/scim_table_imengine_setup.cpp:2036
 msgid "Icon File:"
 msgstr "File icone:"
 
-#: src/scim_table_imengine_setup.cpp:2044
+#: src/scim_table_imengine_setup.cpp:2046
 msgid "Browse"
 msgstr "Sfoglia"
 
-#: src/scim_table_imengine_setup.cpp:2051
+#: src/scim_table_imengine_setup.cpp:2053
 msgid "The icon file of this table."
 msgstr "Il file icone di questa tabella."
 
-#: src/scim_table_imengine_setup.cpp:2055
+#: src/scim_table_imengine_setup.cpp:2057
 msgid "Supported Languages:"
 msgstr "Lingue supportate:"
 
-#: src/scim_table_imengine_setup.cpp:2060
+#: src/scim_table_imengine_setup.cpp:2062
 msgid "The languages supported by this table."
 msgstr "Le lingue supportate da questa tabella."
 
-#: src/scim_table_imengine_setup.cpp:2064
+#: src/scim_table_imengine_setup.cpp:2066
 msgid "Status Prompt:"
 msgstr "Prompt di stato:"
 
-#: src/scim_table_imengine_setup.cpp:2069
+#: src/scim_table_imengine_setup.cpp:2071
 msgid "A prompt string to be shown in status area."
 msgstr "Una stringa di prompt da visualizzare nell'area di stato."
 
-#: src/scim_table_imengine_setup.cpp:2073
+#: src/scim_table_imengine_setup.cpp:2075
 msgid "Symbol:"
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:2080
+#: src/scim_table_imengine_setup.cpp:2082
 msgid ""
 "A few characters identifying this table, drawn as text where an icon cannot "
 "follow the theme's colours, such as a tray item. Defaults to the first "
 "character of the name."
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:2086
+#: src/scim_table_imengine_setup.cpp:2088
 msgid "Valid Input Chars:"
 msgstr "Caratteri di inserimento validi:"
 
-#: src/scim_table_imengine_setup.cpp:2091
+#: src/scim_table_imengine_setup.cpp:2093
 msgid "The valid input chars of this table."
 msgstr "I caratteri di inserimento validi di questa tabella."
 
-#: src/scim_table_imengine_setup.cpp:2095
+#: src/scim_table_imengine_setup.cpp:2097
 msgid "Multi Wildcard Char:"
 msgstr "Carattere jolly multiplo:"
 
-#: src/scim_table_imengine_setup.cpp:2101
+#: src/scim_table_imengine_setup.cpp:2103
 msgid ""
 "The multi wildcard chars of this table. These chars can be used to match one "
 "or more arbitrary chars."
@@ -726,11 +726,11 @@ msgstr ""
 "I caratteri jolly multipli di questa tabella. Questi caratteri possono "
 "essere usati per corrispondere a uno o più caratteri arbitrari."
 
-#: src/scim_table_imengine_setup.cpp:2106
+#: src/scim_table_imengine_setup.cpp:2108
 msgid "Single Wildcard Char:"
 msgstr "Carattere jolly singolo:"
 
-#: src/scim_table_imengine_setup.cpp:2112
+#: src/scim_table_imengine_setup.cpp:2114
 msgid ""
 "The single wildcard chars of this table.These chars can be used to match one "
 "arbitrary char."
@@ -738,31 +738,31 @@ msgstr ""
 "I caratteri jolly singoli di questa tabella. Questi caratteri possono essere "
 "usati per corrispondere a un carattere arbitrario."
 
-#: src/scim_table_imengine_setup.cpp:2129
+#: src/scim_table_imengine_setup.cpp:2131
 msgid "..."
 msgstr "..."
 
-#: src/scim_table_imengine_setup.cpp:2142
+#: src/scim_table_imengine_setup.cpp:2144
 msgid "Max Key Length:"
 msgstr "Lunghezza massima dei tasti:"
 
-#: src/scim_table_imengine_setup.cpp:2148
+#: src/scim_table_imengine_setup.cpp:2150
 msgid "The maxmium length of key strings."
 msgstr "La lunghezza massima delle stringhe di tasti."
 
-#: src/scim_table_imengine_setup.cpp:2152
+#: src/scim_table_imengine_setup.cpp:2154
 msgid "Show Key Prompt:"
 msgstr "Mostra prompt del tasto:"
 
-#: src/scim_table_imengine_setup.cpp:2160
+#: src/scim_table_imengine_setup.cpp:2162
 msgid "If true then the key prompts will be shown instead of the raw keys."
 msgstr "Se vero, saranno mostrati i prompt dei tasti invece dei tasti grezzi."
 
-#: src/scim_table_imengine_setup.cpp:2165
+#: src/scim_table_imengine_setup.cpp:2167
 msgid "Auto Select:"
 msgstr "Selezione automatica:"
 
-#: src/scim_table_imengine_setup.cpp:2173
+#: src/scim_table_imengine_setup.cpp:2175
 msgid ""
 "If true then the first candidate phrase will be selected automatically when "
 "inputing the next key."
@@ -770,11 +770,11 @@ msgstr ""
 "Se vero, la prima frase candidata sarà selezionata automaticamente quando si "
 "inserisce il prossimo tasto."
 
-#: src/scim_table_imengine_setup.cpp:2178
+#: src/scim_table_imengine_setup.cpp:2180
 msgid "Auto Wildcard:"
 msgstr "Jolly automatico:"
 
-#: src/scim_table_imengine_setup.cpp:2186
+#: src/scim_table_imengine_setup.cpp:2188
 #, fuzzy
 msgid ""
 "If true then a multi wildcard char will be appended to the end of the "
@@ -783,11 +783,11 @@ msgstr ""
 "Se vero, un carattere jolly multiplo sarà aggiunto alla fine della stringa "
 "di tasti inseriti quando si cercano le frasi."
 
-#: src/scim_table_imengine_setup.cpp:2191
+#: src/scim_table_imengine_setup.cpp:2193
 msgid "Auto Commit:"
 msgstr "Consegna automatica:"
 
-#: src/scim_table_imengine_setup.cpp:2199
+#: src/scim_table_imengine_setup.cpp:2201
 msgid ""
 "If true then the converted result string will be committed to client "
 "automatically."
@@ -795,11 +795,11 @@ msgstr ""
 "Se vero, la stringa risultante convertita sarà automaticamente consegnata al "
 "client."
 
-#: src/scim_table_imengine_setup.cpp:2204
+#: src/scim_table_imengine_setup.cpp:2206
 msgid "Auto Split:"
 msgstr "Divisione automatica:"
 
-#: src/scim_table_imengine_setup.cpp:2212
+#: src/scim_table_imengine_setup.cpp:2214
 #, fuzzy
 msgid ""
 "If true then the inputted key string will be split automatically when "
@@ -808,11 +808,11 @@ msgstr ""
 "Se vero, la stringa di tasti inserita sarà divisa automaticamente quando "
 "necessario."
 
-#: src/scim_table_imengine_setup.cpp:2217
+#: src/scim_table_imengine_setup.cpp:2219
 msgid "Discard Invalid Key:"
 msgstr "Scarta tasto non valido:"
 
-#: src/scim_table_imengine_setup.cpp:2225
+#: src/scim_table_imengine_setup.cpp:2227
 msgid ""
 "If true then the invalid key will be discarded automatically.This option is "
 "only valid when Auto Select and Auto Commit is true."
@@ -820,19 +820,19 @@ msgstr ""
 "Se vero, il tasto non valido sarà scartato automaticamente. Questa opzione è "
 "valida solo quando sono vere la selezione e la consegna automatiche."
 
-#: src/scim_table_imengine_setup.cpp:2230
+#: src/scim_table_imengine_setup.cpp:2232
 msgid "Dynamic Adjust:"
 msgstr "Regolazione dinamica:"
 
-#: src/scim_table_imengine_setup.cpp:2238
+#: src/scim_table_imengine_setup.cpp:2240
 msgid "If true then the phrases' frequencies will be adjusted dynamically."
 msgstr "Se vero, le frequenze delle frasi saranno regolate dinamicamente."
 
-#: src/scim_table_imengine_setup.cpp:2243
+#: src/scim_table_imengine_setup.cpp:2245
 msgid "Auto Fill Preedit Area:"
 msgstr "Riempimento automatico dell'area di premodifica:"
 
-#: src/scim_table_imengine_setup.cpp:2251
+#: src/scim_table_imengine_setup.cpp:2253
 msgid ""
 "If true then the preedit string will be filled up with the current candiate "
 "phrase automatically.This option is only valid when Auto Select is TRUE."
@@ -841,11 +841,11 @@ msgstr ""
 "frase candidata attuale. Questa opzione è valida solo quando la selezione "
 "automatica è vera."
 
-#: src/scim_table_imengine_setup.cpp:2257
+#: src/scim_table_imengine_setup.cpp:2259
 msgid "Always Show Lookup Table:"
 msgstr "Mostra sempre la tabella di riferimento:"
 
-#: src/scim_table_imengine_setup.cpp:2265
+#: src/scim_table_imengine_setup.cpp:2267
 msgid ""
 "If true then the lookup table will always be shown when any candidate phrase "
 "is available. Otherwise the lookup table will only be shown when necessary.\n"
@@ -858,71 +858,71 @@ msgstr ""
 "Se il riempimento automatico è falso, questa opzione non avrà effetto, e "
 "sarà sempre vera."
 
-#: src/scim_table_imengine_setup.cpp:2273
+#: src/scim_table_imengine_setup.cpp:2275
 msgid "Default Full Width Punct:"
 msgstr "Punteggiatura predefinita a larghezza piena:"
 
-#: src/scim_table_imengine_setup.cpp:2281
+#: src/scim_table_imengine_setup.cpp:2283
 msgid "If true then full width punctuations will be inputted by default."
 msgstr ""
 "Se vero, saranno inseriti segni di punteggiatura a larghezza piena come "
 "impostazione predefinita."
 
-#: src/scim_table_imengine_setup.cpp:2285
+#: src/scim_table_imengine_setup.cpp:2287
 msgid "Default Full Width Letter:"
 msgstr "Lettere predefinite a larghezza piena:"
 
-#: src/scim_table_imengine_setup.cpp:2293
+#: src/scim_table_imengine_setup.cpp:2295
 msgid "If true then full width letters will be inputted by default."
 msgstr ""
 "Se vero, saranno inserite lettere a larghezza piena come impostazione "
 "predefinita."
 
-#: src/scim_table_imengine_setup.cpp:2394
+#: src/scim_table_imengine_setup.cpp:2396
 msgid "Invalid icon file."
 msgstr "File icone non valido."
 
-#: src/scim_table_imengine_setup.cpp:2399
+#: src/scim_table_imengine_setup.cpp:2401
 msgid "Invalid languages."
 msgstr "Lingue non valide."
 
-#: src/scim_table_imengine_setup.cpp:2404
+#: src/scim_table_imengine_setup.cpp:2406
 msgid "Invalid status prompt."
 msgstr "Prompt di stato non valido."
 
-#: src/scim_table_imengine_setup.cpp:2414
+#: src/scim_table_imengine_setup.cpp:2416
 msgid "Invalid symbol. At most 4 characters."
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:2423
+#: src/scim_table_imengine_setup.cpp:2425
 msgid "Invalid multi wildcard chars."
 msgstr "Caratteri jolly multipli non validi."
 
-#: src/scim_table_imengine_setup.cpp:2435
+#: src/scim_table_imengine_setup.cpp:2437
 msgid "Invalid single wildcard chars."
 msgstr "Caratteri jolly singoli non validi."
 
-#: src/scim_table_imengine_setup.cpp:2443
+#: src/scim_table_imengine_setup.cpp:2445
 msgid "Invalid commit keys."
 msgstr "Tasti di consegna non validi."
 
-#: src/scim_table_imengine_setup.cpp:2448
+#: src/scim_table_imengine_setup.cpp:2450
 msgid "Invalid select keys."
 msgstr "Tasti di selezione non validi."
 
-#: src/scim_table_imengine_setup.cpp:2453
+#: src/scim_table_imengine_setup.cpp:2455
 msgid "Invalid page up keys."
 msgstr "Tasti pagina su non validi."
 
-#: src/scim_table_imengine_setup.cpp:2458
+#: src/scim_table_imengine_setup.cpp:2460
 msgid "Invalid page down keys."
 msgstr "Tasti pagina giù non validi."
 
-#: src/scim_table_imengine_setup.cpp:2464
+#: src/scim_table_imengine_setup.cpp:2466
 msgid "Invalid max key length."
 msgstr "Lunghezza massima dei tasti non valida."
 
-#: src/scim_table_imengine_setup.cpp:2567
+#: src/scim_table_imengine_setup.cpp:2569
 #, c-format
 msgid "Failed to save table %s!"
 msgstr "Salvataggio della tabella %s non riuscito!"

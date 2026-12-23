@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: SCIM\n"
 "Report-Msgid-Bugs-To: https://github.com/scim-im/scim-tables\n"
-"POT-Creation-Date: 2026-12-22 23:04+0900\n"
+"POT-Creation-Date: 2026-12-24 00:16+0900\n"
 "PO-Revision-Date: 2004-08-25 00:43+0800\n"
 "Last-Translator: Kitae <kitae@spymac..com>\n"
 "Language-Team: Korean <en@li.org>\n"
@@ -333,11 +333,11 @@ msgid ""
 msgstr ""
 "선택된 문절을 지우기 위한 키 설정. 수정을 위해 오른쪽 단추를 선택하세요."
 
-#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1981
+#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1983
 msgid "_Cancel"
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1982
+#: src/scim_table_imengine_setup.cpp:470 src/scim_table_imengine_setup.cpp:1984
 msgid "_OK"
 msgstr ""
 
@@ -474,31 +474,31 @@ msgstr "키보드"
 msgid "Table Management"
 msgstr "테이블 관리"
 
-#: src/scim_table_imengine_setup.cpp:1154
+#: src/scim_table_imengine_setup.cpp:1156
 msgid "Select an icon file"
 msgstr "아이콘 파일 선택"
 
-#: src/scim_table_imengine_setup.cpp:1285
+#: src/scim_table_imengine_setup.cpp:1287
 msgid "User"
 msgstr "사용자"
 
-#: src/scim_table_imengine_setup.cpp:1285
+#: src/scim_table_imengine_setup.cpp:1287
 msgid "System"
 msgstr "시스템"
 
-#: src/scim_table_imengine_setup.cpp:1464
+#: src/scim_table_imengine_setup.cpp:1466
 #, c-format
 msgid "Failed to install the table to %s!"
 msgstr "%s 테이블을 설치하는데 실패했습니다!"
 
-#: src/scim_table_imengine_setup.cpp:1505
+#: src/scim_table_imengine_setup.cpp:1507
 msgid ""
 "Failed to install the table! A table with the same file name was already "
 "installed."
 msgstr ""
 "테이블 파일을 설치하는데 실패했습니다! 똑같은 파일이 이미 설치 되어 있습니다."
 
-#: src/scim_table_imengine_setup.cpp:1512
+#: src/scim_table_imengine_setup.cpp:1514
 msgid ""
 "A table with the same file name was already installed. Do you want to "
 "overwrite it?"
@@ -506,7 +506,7 @@ msgstr ""
 "테이블이 이미 설치되어 같은 이름의 테이블 파일이 있습니다. 덮어 쓰기를 하겠습"
 "니까?"
 
-#: src/scim_table_imengine_setup.cpp:1560
+#: src/scim_table_imengine_setup.cpp:1562
 msgid ""
 "Failed to install the table! Another version of this table was already "
 "installed."
@@ -514,7 +514,7 @@ msgstr ""
 "테이블 파일을 설치하는데 실패했습니다. 기존에 다른 버전의 테이블 파일이 이미 "
 "설치 되어 있습니다."
 
-#: src/scim_table_imengine_setup.cpp:1567
+#: src/scim_table_imengine_setup.cpp:1569
 msgid ""
 "Another version of this table was already installed. Do you want to replace "
 "it with the new one?"
@@ -522,187 +522,187 @@ msgstr ""
 "다른 버전의 테이블 파일이 이미 설치 되어 있습니다. 새 파일로 덥어 쓰기를 하겠"
 "습니까?"
 
-#: src/scim_table_imengine_setup.cpp:1611
+#: src/scim_table_imengine_setup.cpp:1613
 msgid "Failed to install the table! It's already in table file directory."
 msgstr ""
 "테이블을 설치하는데 실패했습니다. 이미 디렉토리에 테이블 파일이 존재합니다."
 
-#: src/scim_table_imengine_setup.cpp:1624
+#: src/scim_table_imengine_setup.cpp:1626
 msgid "Failed to load the table file!"
 msgstr "테이블 파일을 불러들이는데 실패했습니다!"
 
-#: src/scim_table_imengine_setup.cpp:1645
+#: src/scim_table_imengine_setup.cpp:1647
 msgid "Please select the table file to be installed."
 msgstr "설치할 테이블 파일을 선택하세요."
 
-#: src/scim_table_imengine_setup.cpp:1666
+#: src/scim_table_imengine_setup.cpp:1668
 msgid "Failed to delete the table file!"
 msgstr "테이블 파일을 지우는데 실패했습니다!"
 
-#: src/scim_table_imengine_setup.cpp:1697
+#: src/scim_table_imengine_setup.cpp:1699
 #, c-format
 msgid "Can not delete the file %s!"
 msgstr "%s 파일을 지울 수 없습니다."
 
-#: src/scim_table_imengine_setup.cpp:1708
+#: src/scim_table_imengine_setup.cpp:1710
 msgid "Are you sure to delete this table file?"
 msgstr "이 테이블을 지울려고 하는게 확실합니까?"
 
-#: src/scim_table_imengine_setup.cpp:1718
-#: src/scim_table_imengine_setup.cpp:2153
-#: src/scim_table_imengine_setup.cpp:2166
-#: src/scim_table_imengine_setup.cpp:2179
-#: src/scim_table_imengine_setup.cpp:2192
-#: src/scim_table_imengine_setup.cpp:2205
-#: src/scim_table_imengine_setup.cpp:2218
-#: src/scim_table_imengine_setup.cpp:2231
-#: src/scim_table_imengine_setup.cpp:2244
-#: src/scim_table_imengine_setup.cpp:2258
-#: src/scim_table_imengine_setup.cpp:2274
-#: src/scim_table_imengine_setup.cpp:2286
+#: src/scim_table_imengine_setup.cpp:1720
+#: src/scim_table_imengine_setup.cpp:2155
+#: src/scim_table_imengine_setup.cpp:2168
+#: src/scim_table_imengine_setup.cpp:2181
+#: src/scim_table_imengine_setup.cpp:2194
+#: src/scim_table_imengine_setup.cpp:2207
+#: src/scim_table_imengine_setup.cpp:2220
+#: src/scim_table_imengine_setup.cpp:2233
+#: src/scim_table_imengine_setup.cpp:2246
+#: src/scim_table_imengine_setup.cpp:2260
+#: src/scim_table_imengine_setup.cpp:2276
+#: src/scim_table_imengine_setup.cpp:2288
 msgid "True"
 msgstr "참"
 
-#: src/scim_table_imengine_setup.cpp:1720
+#: src/scim_table_imengine_setup.cpp:1722
 msgid "False"
 msgstr "거짓"
 
-#: src/scim_table_imengine_setup.cpp:1946
+#: src/scim_table_imengine_setup.cpp:1948
 msgid "Split Keys:"
 msgstr "분할 키들:"
 
-#: src/scim_table_imengine_setup.cpp:1947
+#: src/scim_table_imengine_setup.cpp:1949
 msgid "The key strokes to split inputted string."
 msgstr "키입력은 입력된 문자열을 나눈것입니다."
 
-#: src/scim_table_imengine_setup.cpp:1949
+#: src/scim_table_imengine_setup.cpp:1951
 msgid "Commit Keys:"
 msgstr "응답 키들:"
 
-#: src/scim_table_imengine_setup.cpp:1950
+#: src/scim_table_imengine_setup.cpp:1952
 msgid "The key strokes to commit converted result to client."
 msgstr "키입력은 클라이언트에 결과를 전달할것입니다."
 
-#: src/scim_table_imengine_setup.cpp:1952
+#: src/scim_table_imengine_setup.cpp:1954
 msgid "Forward Keys:"
 msgstr "이전 키:"
 
-#: src/scim_table_imengine_setup.cpp:1953
+#: src/scim_table_imengine_setup.cpp:1955
 msgid "The key strokes to forward inputted string to client."
 msgstr "키 입력은 입력된 문자열을 클라이언트에거 전달한다."
 
-#: src/scim_table_imengine_setup.cpp:1955
+#: src/scim_table_imengine_setup.cpp:1957
 msgid "Select Keys:"
 msgstr "선택 키:"
 
-#: src/scim_table_imengine_setup.cpp:1956
+#: src/scim_table_imengine_setup.cpp:1958
 msgid "The key strokes to select candidate phrases in lookup table."
 msgstr "이 키 입력이 미리보기 테이블에서 추천되는 단어를 선택하게 한다."
 
-#: src/scim_table_imengine_setup.cpp:1958
+#: src/scim_table_imengine_setup.cpp:1960
 msgid "Page Up Keys:"
 msgstr "위 페이지로 키:"
 
-#: src/scim_table_imengine_setup.cpp:1959
+#: src/scim_table_imengine_setup.cpp:1961
 msgid "The lookup table page up keys"
 msgstr "미리보기 테이블을 이전페이지로 이동키"
 
-#: src/scim_table_imengine_setup.cpp:1961
+#: src/scim_table_imengine_setup.cpp:1963
 msgid "Page Down Keys:"
 msgstr "아래 페이지로 키:"
 
-#: src/scim_table_imengine_setup.cpp:1962
+#: src/scim_table_imengine_setup.cpp:1964
 msgid "The lookup table page down keys"
 msgstr "미리보기 테이블 다음 페이지로 이동 키"
 
-#: src/scim_table_imengine_setup.cpp:1978
+#: src/scim_table_imengine_setup.cpp:1980
 msgid "Table Properties"
 msgstr "테이블 설정"
 
-#: src/scim_table_imengine_setup.cpp:1998
+#: src/scim_table_imengine_setup.cpp:2000
 msgid "Name:"
 msgstr "이름:"
 
-#: src/scim_table_imengine_setup.cpp:2003
+#: src/scim_table_imengine_setup.cpp:2005
 msgid "The name of this table."
 msgstr "테이블 이름."
 
-#: src/scim_table_imengine_setup.cpp:2007
+#: src/scim_table_imengine_setup.cpp:2009
 msgid "Author:"
 msgstr "작성자:"
 
-#: src/scim_table_imengine_setup.cpp:2012
+#: src/scim_table_imengine_setup.cpp:2014
 msgid "The author of this table."
 msgstr "테이블 작성자."
 
-#: src/scim_table_imengine_setup.cpp:2016
+#: src/scim_table_imengine_setup.cpp:2018
 msgid "UUID:"
 msgstr "UUID:"
 
-#: src/scim_table_imengine_setup.cpp:2021
+#: src/scim_table_imengine_setup.cpp:2023
 msgid "The unique ID of this table."
 msgstr "테이블 고유 번호."
 
-#: src/scim_table_imengine_setup.cpp:2025
+#: src/scim_table_imengine_setup.cpp:2027
 msgid "Serial Number:"
 msgstr "시리얼 번호:"
 
-#: src/scim_table_imengine_setup.cpp:2030
+#: src/scim_table_imengine_setup.cpp:2032
 msgid "The serial number of this table."
 msgstr "테이블의 시리얼번호."
 
-#: src/scim_table_imengine_setup.cpp:2034
+#: src/scim_table_imengine_setup.cpp:2036
 msgid "Icon File:"
 msgstr "아이콘 파일:"
 
-#: src/scim_table_imengine_setup.cpp:2044
+#: src/scim_table_imengine_setup.cpp:2046
 msgid "Browse"
 msgstr "찾아보기"
 
-#: src/scim_table_imengine_setup.cpp:2051
+#: src/scim_table_imengine_setup.cpp:2053
 msgid "The icon file of this table."
 msgstr "테이블의 아이콘 파일."
 
-#: src/scim_table_imengine_setup.cpp:2055
+#: src/scim_table_imengine_setup.cpp:2057
 msgid "Supported Languages:"
 msgstr "지원 언어:"
 
-#: src/scim_table_imengine_setup.cpp:2060
+#: src/scim_table_imengine_setup.cpp:2062
 msgid "The languages supported by this table."
 msgstr "이 테이블이 지원하는 언어들."
 
-#: src/scim_table_imengine_setup.cpp:2064
+#: src/scim_table_imengine_setup.cpp:2066
 msgid "Status Prompt:"
 msgstr "상태 프롬프트:"
 
-#: src/scim_table_imengine_setup.cpp:2069
+#: src/scim_table_imengine_setup.cpp:2071
 msgid "A prompt string to be shown in status area."
 msgstr "문자열 프롬프트가 상태장 내에서 보여짐."
 
-#: src/scim_table_imengine_setup.cpp:2073
+#: src/scim_table_imengine_setup.cpp:2075
 msgid "Symbol:"
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:2080
+#: src/scim_table_imengine_setup.cpp:2082
 msgid ""
 "A few characters identifying this table, drawn as text where an icon cannot "
 "follow the theme's colours, such as a tray item. Defaults to the first "
 "character of the name."
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:2086
+#: src/scim_table_imengine_setup.cpp:2088
 msgid "Valid Input Chars:"
 msgstr "정확한 입력 문자:"
 
-#: src/scim_table_imengine_setup.cpp:2091
+#: src/scim_table_imengine_setup.cpp:2093
 msgid "The valid input chars of this table."
 msgstr "이 테이블에 재대로된 입력 문자."
 
-#: src/scim_table_imengine_setup.cpp:2095
+#: src/scim_table_imengine_setup.cpp:2097
 msgid "Multi Wildcard Char:"
 msgstr "멀티 와일드카드 문자:"
 
-#: src/scim_table_imengine_setup.cpp:2101
+#: src/scim_table_imengine_setup.cpp:2103
 msgid ""
 "The multi wildcard chars of this table. These chars can be used to match one "
 "or more arbitrary chars."
@@ -710,11 +710,11 @@ msgstr ""
 "이 테이블의 멀티 와일드카드 문자들은 하나 또는 그 이상의 임의의 문자를 비교하"
 "는데 사용 될수 있습니다."
 
-#: src/scim_table_imengine_setup.cpp:2106
+#: src/scim_table_imengine_setup.cpp:2108
 msgid "Single Wildcard Char:"
 msgstr "단일 와일드카드 문자:"
 
-#: src/scim_table_imengine_setup.cpp:2112
+#: src/scim_table_imengine_setup.cpp:2114
 msgid ""
 "The single wildcard chars of this table.These chars can be used to match one "
 "arbitrary char."
@@ -722,42 +722,42 @@ msgstr ""
 "이 테이블의 단일 와일드카드 문자들은 하나의 임의의 문자를 비교하는데사용 될"
 "수 있다."
 
-#: src/scim_table_imengine_setup.cpp:2129
+#: src/scim_table_imengine_setup.cpp:2131
 msgid "..."
 msgstr "..."
 
-#: src/scim_table_imengine_setup.cpp:2142
+#: src/scim_table_imengine_setup.cpp:2144
 msgid "Max Key Length:"
 msgstr "최대 키 길이:"
 
-#: src/scim_table_imengine_setup.cpp:2148
+#: src/scim_table_imengine_setup.cpp:2150
 msgid "The maxmium length of key strings."
 msgstr "키 문자열의 최대 길이."
 
-#: src/scim_table_imengine_setup.cpp:2152
+#: src/scim_table_imengine_setup.cpp:2154
 msgid "Show Key Prompt:"
 msgstr "키 상태 보임:"
 
-#: src/scim_table_imengine_setup.cpp:2160
+#: src/scim_table_imengine_setup.cpp:2162
 msgid "If true then the key prompts will be shown instead of the raw keys."
 msgstr "만약 참이면 키상태가 로키 상태 되신 보여 줄것입니다."
 
-#: src/scim_table_imengine_setup.cpp:2165
+#: src/scim_table_imengine_setup.cpp:2167
 msgid "Auto Select:"
 msgstr "자동 선택:"
 
-#: src/scim_table_imengine_setup.cpp:2173
+#: src/scim_table_imengine_setup.cpp:2175
 msgid ""
 "If true then the first candidate phrase will be selected automatically when "
 "inputing the next key."
 msgstr ""
 "만약 참이면 다음 키를 넣을때 첫번째 후보 문구가 자동으로 선택될것입니다."
 
-#: src/scim_table_imengine_setup.cpp:2178
+#: src/scim_table_imengine_setup.cpp:2180
 msgid "Auto Wildcard:"
 msgstr "자동 와일드카드:"
 
-#: src/scim_table_imengine_setup.cpp:2186
+#: src/scim_table_imengine_setup.cpp:2188
 #, fuzzy
 msgid ""
 "If true then a multi wildcard char will be appended to the end of the "
@@ -766,32 +766,32 @@ msgstr ""
 "만약 참이면 절 을 찾을 때 멀티 와일드카드 문자가 자동으로 입력하는 문자열 키"
 "에 추가로 붙습니다."
 
-#: src/scim_table_imengine_setup.cpp:2191
+#: src/scim_table_imengine_setup.cpp:2193
 msgid "Auto Commit:"
 msgstr "자동 응답:"
 
-#: src/scim_table_imengine_setup.cpp:2199
+#: src/scim_table_imengine_setup.cpp:2201
 msgid ""
 "If true then the converted result string will be committed to client "
 "automatically."
 msgstr "만약 참이면 변환된 문자열이 자동으로 클라이언터에게 전달 됩니다."
 
-#: src/scim_table_imengine_setup.cpp:2204
+#: src/scim_table_imengine_setup.cpp:2206
 msgid "Auto Split:"
 msgstr "자동 분할:"
 
-#: src/scim_table_imengine_setup.cpp:2212
+#: src/scim_table_imengine_setup.cpp:2214
 #, fuzzy
 msgid ""
 "If true then the inputted key string will be split automatically when "
 "necessary."
 msgstr "만약 참이면 입력하는 문자열이 필요에 따라 자동으로 나뉘어 집니다."
 
-#: src/scim_table_imengine_setup.cpp:2217
+#: src/scim_table_imengine_setup.cpp:2219
 msgid "Discard Invalid Key:"
 msgstr "잘못된 키 버리기:"
 
-#: src/scim_table_imengine_setup.cpp:2225
+#: src/scim_table_imengine_setup.cpp:2227
 msgid ""
 "If true then the invalid key will be discarded automatically.This option is "
 "only valid when Auto Select and Auto Commit is true."
@@ -799,19 +799,19 @@ msgstr ""
 "만약 참이 아니고 잘못된 키라면 자동으로 버려집니다. 이 옵션은 자동선택과 자동"
 "응답이 참일때만 작동합니다."
 
-#: src/scim_table_imengine_setup.cpp:2230
+#: src/scim_table_imengine_setup.cpp:2232
 msgid "Dynamic Adjust:"
 msgstr "동적 조정:"
 
-#: src/scim_table_imengine_setup.cpp:2238
+#: src/scim_table_imengine_setup.cpp:2240
 msgid "If true then the phrases' frequencies will be adjusted dynamically."
 msgstr "만약 참이면 절이 능동적으로 적용됩니다."
 
-#: src/scim_table_imengine_setup.cpp:2243
+#: src/scim_table_imengine_setup.cpp:2245
 msgid "Auto Fill Preedit Area:"
 msgstr "자동 Preedit 영역 채움:"
 
-#: src/scim_table_imengine_setup.cpp:2251
+#: src/scim_table_imengine_setup.cpp:2253
 msgid ""
 "If true then the preedit string will be filled up with the current candiate "
 "phrase automatically.This option is only valid when Auto Select is TRUE."
@@ -819,11 +819,11 @@ msgstr ""
 "만약 참이면 미리 입력된 문자열이 현재 추천되는 절로 자동으로 채워져질것 입니"
 "다. 이 옵션은 자동선택이 참일때만 작동합니다."
 
-#: src/scim_table_imengine_setup.cpp:2257
+#: src/scim_table_imengine_setup.cpp:2259
 msgid "Always Show Lookup Table:"
 msgstr "미리보기 테이블 항상 보임:"
 
-#: src/scim_table_imengine_setup.cpp:2265
+#: src/scim_table_imengine_setup.cpp:2267
 msgid ""
 "If true then the lookup table will always be shown when any candidate phrase "
 "is available. Otherwise the lookup table will only be shown when necessary.\n"
@@ -834,67 +834,67 @@ msgstr ""
 "지 않다면 미리보기태이블은 필요할 때만 보여집니다.\n"
 "만약 자동 체우기가 거짓이면 이 설정은 아무 효과 없이 항상 참이 된다."
 
-#: src/scim_table_imengine_setup.cpp:2273
+#: src/scim_table_imengine_setup.cpp:2275
 msgid "Default Full Width Punct:"
 msgstr "기본 전각 구두점:"
 
-#: src/scim_table_imengine_setup.cpp:2281
+#: src/scim_table_imengine_setup.cpp:2283
 msgid "If true then full width punctuations will be inputted by default."
 msgstr "만약 참이면 전각 구두점 이 기본으로 입력됩니다."
 
-#: src/scim_table_imengine_setup.cpp:2285
+#: src/scim_table_imengine_setup.cpp:2287
 msgid "Default Full Width Letter:"
 msgstr "기본 전각 문자:"
 
-#: src/scim_table_imengine_setup.cpp:2293
+#: src/scim_table_imengine_setup.cpp:2295
 msgid "If true then full width letters will be inputted by default."
 msgstr "만약 참이면 전각 문자가 기본으로 입력됩니다."
 
-#: src/scim_table_imengine_setup.cpp:2394
+#: src/scim_table_imengine_setup.cpp:2396
 msgid "Invalid icon file."
 msgstr "잘못된 아이콘 파일."
 
-#: src/scim_table_imengine_setup.cpp:2399
+#: src/scim_table_imengine_setup.cpp:2401
 msgid "Invalid languages."
 msgstr "잘못된 언어."
 
-#: src/scim_table_imengine_setup.cpp:2404
+#: src/scim_table_imengine_setup.cpp:2406
 msgid "Invalid status prompt."
 msgstr "잘못된 상태 프롬프트."
 
-#: src/scim_table_imengine_setup.cpp:2414
+#: src/scim_table_imengine_setup.cpp:2416
 msgid "Invalid symbol. At most 4 characters."
 msgstr ""
 
-#: src/scim_table_imengine_setup.cpp:2423
+#: src/scim_table_imengine_setup.cpp:2425
 msgid "Invalid multi wildcard chars."
 msgstr "잘못된 멀티 와일드카드 문자."
 
-#: src/scim_table_imengine_setup.cpp:2435
+#: src/scim_table_imengine_setup.cpp:2437
 msgid "Invalid single wildcard chars."
 msgstr "잘못된 단일 와일드 카드 문자."
 
-#: src/scim_table_imengine_setup.cpp:2443
+#: src/scim_table_imengine_setup.cpp:2445
 msgid "Invalid commit keys."
 msgstr "잘못된 응답 키."
 
-#: src/scim_table_imengine_setup.cpp:2448
+#: src/scim_table_imengine_setup.cpp:2450
 msgid "Invalid select keys."
 msgstr "잘못된 선택 키."
 
-#: src/scim_table_imengine_setup.cpp:2453
+#: src/scim_table_imengine_setup.cpp:2455
 msgid "Invalid page up keys."
 msgstr "잘못된 위페이지로 이동키."
 
-#: src/scim_table_imengine_setup.cpp:2458
+#: src/scim_table_imengine_setup.cpp:2460
 msgid "Invalid page down keys."
 msgstr "잘못된 아래 페이지로 이동키."
 
-#: src/scim_table_imengine_setup.cpp:2464
+#: src/scim_table_imengine_setup.cpp:2466
 msgid "Invalid max key length."
 msgstr "잘못된 최대화 키 길이."
 
-#: src/scim_table_imengine_setup.cpp:2567
+#: src/scim_table_imengine_setup.cpp:2569
 #, c-format
 msgid "Failed to save table %s!"
 msgstr "%s 테이블을 저장하는데 실패했습니다."
