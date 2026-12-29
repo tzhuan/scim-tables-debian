@@ -1,5 +1,5 @@
 Source: scim-tables
-Standards-Version: 4.7.3
+Standards-Version: 4.7.4
 Maintainer: Tz-Huan Huang <tzhuan@gmail.com>
 Uploaders:
  Toni Mueller <toni@debian.org>,
@@ -8,7 +8,6 @@ Build-Depends:
  debhelper-compat (= 13),
  pkgconf,
  gettext,
- intltool,
  libscim-dev (>= 1.5.0),
 Vcs-Browser: https://salsa.debian.org/input-method-team/scim-tables
 Vcs-Git: https://salsa.debian.org/input-method-team/scim-tables.git
@@ -26,7 +25,7 @@ Description: generic tables IM engine module for SCIM platform
  SCIM (Smart Common Input Method) is an input method (IM) platform.
  .
  This package is the generic tables IM engine for SCIM.  With data tables this
- module can provides input method for various languages.
+ module can provide input methods for various languages.
  .
  For details about SCIM, please see the description of package scim.
 
@@ -68,13 +67,13 @@ Description: Japanese input method data tables for SCIM platform
  SCIM (Smart Common Input Method) is an input method (IM) platform.
  .
  This package contains SCIM table-based input method data for Japanese.
- Currently the provided tables are Hiragana, Katagana, and Nippon.
+ Currently the provided tables are Hiragana, Katakana, and Nippon.
  .
  Note the table-based Japanese input method provided in this package is
- very primitive, probably only useful for people just start learning
- Japanese, and most certainly doesn't fit native speakers' need.  Users
+ very primitive, probably only useful for people just starting to learn
+ Japanese, and most certainly does not meet native speakers' needs.  Users
  who need to input Japanese all the time should look at other SCIM
- modules for Japanese, such as scim-anthy package.
+ modules for Japanese, such as the scim-anthy package.
  .
  For details about SCIM, please see the description of package scim.
 
@@ -92,10 +91,10 @@ Description: Korean input method data tables for SCIM platform
  Currently the provided tables are Hangul, Hangul Romaja, and Hanja.
  .
  Note the table-based Korean input method provided in this package is
- very primitive, probably only useful for people just start learning
- Korean, and most certainly doesn't fit native speakers' need.  Users
+ very primitive, probably only useful for people just starting to learn
+ Korean, and most certainly does not meet native speakers' needs.  Users
  who need to input Korean all the time should look at other SCIM modules
- for Korean, such as scim-hangul package.
+ for Korean, such as scim-m17n.
  .
  For details about SCIM, please see the description of package scim.
 
@@ -109,16 +108,18 @@ Enhances:
 Description: miscellaneous input method data tables for SCIM platform
  SCIM (Smart Common Input Method) is an input method (IM) platform.
  .
- This package contains SCIM input method data tables for non-CJK languages.
- The currently supported languages are Amharic, Arabic, Nepali, Russian, Thai,
- Ukrainian, Vietnamese, several Indic languages (Bengali, Gujarati, Hindi,
- Kannada, Malayalam, Punjabi, Tamil and Telugu), and the traditional scripts
- of Indonesia (Balinese, Batak, Javanese, Buginese, Rejang and Sundanese).  It
- also provides support for X-SAMPA and LaTeX style input.
+ This package contains SCIM input method data tables mainly for non-CJK
+ languages.  The currently supported languages are Amharic, Arabic, Greek
+ (polytonic), Hebrew, Nepali, Russian, Thai, Ukrainian, Uyghur, Vietnamese,
+ several Indic languages (Bengali, Gujarati, Hindi, Kannada, Malayalam,
+ Marathi, Punjabi, Tamil and Telugu), and the traditional scripts of
+ Indonesia (Balinese, Batak, Javanese, Buginese, Rejang and Sundanese).  It
+ also provides IPA (X-SAMPA and Kirshenbaum) and LaTeX style input, and the
+ Smart CangJie 6 table for Chinese.
  .
  Note many table-based input methods provided in this package are very
- primitive, and probably doesn't fit native speakers' need.  Users
- should also look at scim-m17n package (which uses M17N library) and see
- if it provides better support to the language he/she needs.
+ primitive, and probably do not meet native speakers' needs.  Users
+ should also look at the scim-m17n package (which uses the M17N library)
+ and see if it provides better support for the language they need.
  .
  For details about SCIM, please see the description of package scim.

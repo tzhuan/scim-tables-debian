@@ -13,11 +13,19 @@ scim-tables (1.0.1-1) unstable; urgency=medium
   * Build-depend on libscim-dev (>= 1.5.0), and make scim-modules-table
     depend on scim (>= 1.5.0), whose module directory it installs into.
   * Drop scim_table_imengine_setup.cpp.patch: the setup UI was rewritten.
-  * Drop the unused sharutils build dependency.
+  * Drop the unused sharutils and intltool build dependencies.
   * Remove Rolf Leggewie from Uploaders, who has retired (Closes: #1136453).
   * Acknowledge the NMUs.
+  * d/copyright: list holders and licenses per file: the Indic tables
+    (Sun, Red Hat, C-DAC), SmartCangJie6 (GPL-3+), CantonHK, Stroke5 and
+    Erbi (unversioned GPL), Array30, EZ-Big, Wu and LaTeX, the Nippon
+    table and the KANJIDIC files (EDRDG licence), the man page, the
+    translations and the autotools and gettext files.
+  * Ship KANJIDIC's documentation in UTF-8.
+  * Fix and complete the package descriptions.
+  * Bump Standards-Version to 4.7.4, no changes needed.
 
- -- Tz-Huan Huang <tzhuan@gmail.com>  Sun, 27 Dec 2026 10:32:18 +0900
+ -- Tz-Huan Huang <tzhuan@gmail.com>  Wed, 30 Dec 2026 14:40:10 +0900
 
 scim-tables (0.5.14-2.3) unstable; urgency=medium
 

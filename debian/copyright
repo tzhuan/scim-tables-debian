@@ -3,62 +3,258 @@ Upstream-Name: scim-tables
 Source: https://github.com/scim-im/scim-tables
 
 Files: *
-Copyright: 2002-2006, James Su <suzhe@tsinghua.org.cn> and other contributors.
-    Cougar Liu <liuspider@users.sourceforge.net>
-        skim support (in skim/)
-    Mike FABIAN <mfabian@suse.de>
-        IPA-X-SAMPA (in tables/additional/)
-    Joerg Haustein <jchaustein@gmx.de>
-        LaTeX (in tables/additional/)
-        Amharic (in tables/am/)
-    Mohammad DAMT <mdamt@bisnisweb.com>
-        Arabi (in tables/ar/)
-    Amanpreet Singh Brar <aalam@redhat.com>
-        Bengali-inscipt (in tables/bn/)
-        Punjabi-inscript and Punjabi-jhelum (in tables/pa/)
-    Jatin Nansi <jnansi@redhat.com>
-        Bengali-probhat (in tables/bn/)
-        Gujarati-phonetic (in tables/gu/)
-        Hindi-phonetic (in tables/hi/)
-        Punjabi-phonetic (in tables/pa/)
-        Tamil-phonetic (in tables/ta/)
-    Jens Petersen <petersen@redhat.com>
-        Gujarati-inscript (in tables/gu/)
-        Hindi-inscript (in tables/hi/)
-        Kannada-inscript and Kannada-kgp (in tables/kn/)
-        Malayalam-inscript (in tables/ml/)
-        Tamil-inscript (in tables/ta/)
-        Telugu-inscript (in tables/te/)
-        Thai (in tables/th/)
-    Matthew Fischer <futhark@users.sourceforge.net>
-        Nippon (in tables/ja/)
-        Yawerty (in tables/ru/)
-    Suyash Shrestha <suyash.shr@gmail.com>
-        Nepali_Rom and Nepali_Trad (in tables/ne/)
-    H Parimala and R Hariram Aatreya
-        Tamil-remington (in tables/ta/)
-    Samuel Thibault <samuel.thibault@ens-lyon.org>
-        Viqr (in tables/vi/)
-    Albert Wang <albyu35@ms57.hinet.net>
-        Array30, Dayi3, EZ, and ZhuYin (in tables/zh/)
-    Roy Hiu-yeung Chan <roy.h.y.chan@gmail.com>
-        CangJie3 and Quick (in tables/zh/)
-    Woodman Tuen <wmtuen@gmail.com>
-        EZ-Big (in tables/zh/)
-    <npwjm@163.com>
-        Erbi-QS (in tables/zh/)
-    Zen XioCiun and others
-        Wu (in tables/zh/)
+Copyright: 2002-2006 James Su <suzhe@tsinghua.org.cn> and other contributors
+           and the authors of the tables without a notice of their own:
+           Mike FABIAN <mfabian@suse.de> (IPA-X-SAMPA)
+           Clint Adams <schizo@debian.org> (IPA-Kirshenbaum)
+           Jörg Haustein <jchaustein@gmx.de> (Amharic)
+           Mohammad DAMT <mdamt@bisnisweb.com> (Arabic, Batak, Lontara)
+           Michael Jay <jaymichael@hotmail.com> (greekpoly, classicalhebrew)
+           Ury Marshak (HebrewComputer, RussianComputer)
+           Putu Wiramaswara Widya <initrunlevel0@gmail.com> (Bali, Javanese)
+           Ari Effendi <zerosix06@gmail.com> (Rejang)
+           Yulian Firdaus Hendriyana (Sundanese)
+           Matthew Fischer <futhark@users.sourceforge.net> (Yawerty)
+           Santhosh Thottingal <santhosh00@gmail.com>,
+             Swathanthra Malayalam Computing (Malayalam-phonetic)
+           Suyash Shrestha <suyash.shr@gmail.com> (Nepali_Rom, Nepali_Trad)
+           Yuri Victorovich <yuri@rawbw.com> (RussianTraditional)
+           Daniil Ivanov <daniil.ivanov@gmail.com> (Translit,
+             Ukrainian-Translit)
+           Jens Petersen <petersen@redhat.com> (Thai)
+           Gheyret T.Kenji <gheyret@yahoo.com> (Uyghur-Romanized,
+             Uyghur-Standard)
+           Samuel Thibault <samuel.thibault@ens-lyon.org> (Viqr)
+           Albert Wang <albyu35@ms57.hinet.net> (Dayi3, ZhuYin)
+           Roy Hiu-yeung Chan <roy.h.y.chan@gmail.com> (CangJie3, Quick)
+           Matthew LEE <kocch@msn.com> (Cantonese)
 License: GPL-2+
+Comment: The tables without a notice of their own are distributed as part
+ of scim-tables under its license.  The CangJie tables come from
+ http://www.chinesecj.com, whose README-CangJie.txt states that the
+ input method has no copyright and may be copied freely.
+
+Files: docs/scim-make-table.1
+Copyright: 2005 Ming Hua <minghua@rice.edu>
+License: GPL-2+
+
+Files: tables/bn/Bengali-inscript.txt.in
+       tables/gu/Gujarati-inscript.txt.in
+       tables/hi/Hindi-inscript.txt.in
+       tables/kn/Kannada-inscript.txt.in
+       tables/kn/Kannada-kgp.txt.in
+       tables/ml/Malayalam-inscript.txt.in
+       tables/pa/Punjabi-inscript.txt.in
+       tables/pa/Punjabi-remington.txt.in
+       tables/ta/Tamil-inscript.txt.in
+       tables/te/Telugu-inscript.txt.in
+Copyright: 2003 Sun Microsystems, Inc.
+           Jens Petersen <petersen@redhat.com>
+           Amanpreet Singh Brar <aalam@redhat.com>
+           Sudhakar U, BOSS Team, C-DAC <sudhakaru@cdac.in>
+License: GPL-2+
+Comment: Derived from IIIMF unitLE layouts.  The files carry a copyright
+ line but no license of their own; they are distributed as part of
+ scim-tables under its license.
+
+Files: tables/bn/Bengali-probhat.txt.in
+       tables/gu/Gujarati-phonetic.txt.in
+       tables/hi/Hindi-phonetic.txt.in
+       tables/pa/Punjabi-jhelum.txt.in
+       tables/pa/Punjabi-phonetic.txt.in
+       tables/ta/Tamil-phonetic.txt.in
+       tables/ta/Tamil-remington.txt.in
+       tables/ta/Tamil-tamil99.txt.in
+Copyright: 2004-2005 Red Hat, Inc.
+           Jatin Nansi <jnansi@redhat.com>
+           Amanpreet Singh Brar <apbrar@gmail.com>
+           H Parimala, R Hariram Aatreya
+           Sudhakar U, BOSS Team, C-DAC <sudhakaru@cdac.in>
+License: GPL-2+
+Comment: The files carry a copyright line but no license of their own;
+ they are distributed as part of scim-tables under its license.
+
+Files: tables/hi/Hindi-remington.txt.in
+       tables/mr/Marathi-remington.txt.in
+Copyright: 2006 CDAC-chenai, Inc.
+           Mohammad Umar, NRCFOSS (BOSS Team), C-DAC <omarm@cdac.in>
+License: GPL-2+
+Comment: The files carry a copyright line but no license of their own;
+ they are distributed as part of scim-tables under its license.
+
+Files: tables/additional/LaTeX.txt.in
+Copyright: Plareplane <plareplane@gmail.com>
+           Will Robertson <wspr81@gmail.com>
+License: GPL-2+
+Comment: Based on data from Will Robertson's unicode-math.tex, released
+ under the LPPL, which according to him allows derived work in unrelated
+ contexts to be distributed under any license (see the file header).
+
+Files: tables/ja/Nippon.txt.in
+Copyright: Matthew Fischer <futhark@users.sourceforge.net>
+           2000-2004 James William Breen and The Electronic Dictionary
+           Research and Development Group, Monash University
+License: GPL-2+ and EDRDG
+Comment: The kanji readings come from KANJIDIC.  In
+ tables/ja/kanjidic-permission-to-use-for-scim, Jim Breen gives permission
+ for them to be used to build data files for SCIM, provided that use is
+ documented and a copy of the licence is included; scim-tables-ja ships
+ kanjidic_doc.html and kanjidic_licence.html for that.
+
+Files: tables/ja/kanjidic_doc.html
+       tables/ja/kanjidic_licence.html
+       tables/ja/kanjidic-permission-to-use-for-scim
+Copyright: 2003-2004 The Electronic Dictionary Research and Development
+           Group, Monash University
+License: EDRDG
+
+Files: tables/zh/Array30.txt.in
+Copyright: 1996 Array Technology Ltd. (行列科技)
+           1998-2001 Anthony Fok <foka@debian.org>
+           Albert Wang <albyu35@ms57.hinet.net>
+License: GPL-2+
+Comment: Converted from the data files that Array Technology publicly
+ licensed for porting the Array input method; the conversion is offered
+ under the same public licence or under GPL version 2 or later.
+
+Files: tables/zh/CantonHK.txt.in
+Copyright: 2003 Hong Kong Seniors IT Advocates <info@hkseniors.net>
+           2003 Leung King Man <leungkm1@hotmail.com>
+License: GPL-1+
+Comment: The header says only "版權:GPL" (license: GPL), without a version.
+
+Files: tables/zh/Stroke5.txt.in
+Copyright: 2003 Hong Kong Seniors IT Advocates <info@hkseniors.net>
+           2003 Leung King Man <leungkm1@hotmail.com>
+           2003 Amy Wong <wongkitching01@yahoo.com.hk>
+           2003 Chan Chuen <chanc1002@sinatown.com>
+           2003 Lung Ching Chung <lungcc1067@sinatown.com>
+           2003 Richard Ku <richardkyku@sinatown.com>
+           2003 Mike Wong <mike_lg_wong@yahoo.com.hk>
+           2003 Kwok Kai <kwokkaihk@yahoo.com.hk>
+           2003 Vivian Choi <mtchoi6@yahoo.com.hk>
+License: GPL-1+
+Comment: The header says only "版權:GPL" (license: GPL), without a version.
+
+Files: tables/zh/Erbi.txt.in
+       tables/zh/Erbi-QS.txt.in
+       tables/zh/README-Erbi.txt
+Copyright: xiaolinzi
+           npwjm <npwjm@163.com>
+License: GPL-1+
+Comment: The headers thank xiaolinzi "who allows us to redistribute this
+ table under GPL", without a version.
+
+Files: tables/zh/EZ-Big.txt.in
+Copyright: 輕鬆資訊 (EZ Information)
+           2005 Woodman Tuen <wmtuen@gmail.com>
+License: GPL-2+
+Comment: Released under GPL version 2 or later according to the EZ
+ Information public licence for its large phrase dictionary (see the
+ file header).
+
+Files: tables/zh/SmartCangJie6.txt.in
+Copyright: 2002-2009 麥志洪 <makchehu@netvigator.com>
+           2002-2009 Quintus Leung <quintus@scj2000.net>
+License: GPL-3+
+
+Files: tables/zh/Wu.txt.in
+       tables/zh/README-Wu.txt
+Copyright: 2005 Zen XioCiun and others
+License: GPL-2+
+
+Files: po/*.po
+Copyright: 2004 Free Software Foundation, Inc.
+           2004 James Su <suzhe@tsinghua.org.cn>
+           2004 Jan Hefti <j.hefti@hamburg.de>
+           2004-2005 Damien Menanteau <damien.menanteau@cegetel.net>
+           2004-2005 Federico Zenith <zenith@chemeng.ntnu.no>
+           2005 Amanpreet Singh Brar <amanpreetalam@yahoo.com>
+           2007 Ronald Stroethoff <stroet43@zonnet.nl>
+License: GPL-2+
+
+Files: po/de.po po/fr.po
+Copyright: 2004 James Su <suzhe@tsinghua.org.cn>
+           2004 Jan Hefti <j.hefti@hamburg.de>
+           2004-2005 Damien Menanteau <damien.menanteau@cegetel.net>
+License: LGPL-2+
+Comment: These say they are under the same license as the scim package,
+ LGPL-2+.
+
+Files: configure
+Copyright: 1992-2023 Free Software Foundation, Inc.
+License: FSFUL
+
+Files: m4/*.m4 config.rpath
+Copyright: 1995-2024 Free Software Foundation, Inc.
+License: FSFULLR
+
+Files: Makefile.in */Makefile.in
+Copyright: 1994-2024 Free Software Foundation, Inc.
+License: FSFULLRWD
+
+Files: aclocal.m4
+Copyright: 1996-2024 Free Software Foundation, Inc.
+           2004 Scott James Remnant <scott@netsplit.com>
+           2012-2015 Dan Nicholson <dbn.lists@gmail.com>
+License: FSFULLRWD and GPL-2+ with Autoconf exception
+Comment: The PKG_* macros come from pkg-config's pkg.m4, which is under
+ GPL-2+ with Autoconf exception; the rest is FSFULLRWD.
+
+Files: ltmain.sh
+Copyright: 1996-2024 Free Software Foundation, Inc.
+           2004-2024 Bootstrap Authors
+License: GPL-2+ or Expat, and GPL-2+ with Libtool exception
+Comment: The libtool part is GPL-2+ with Libtool exception; the shell
+ helper functions from the Bootstrap project are under Expat or GPL-2+.
+
+Files: compile depcomp missing ar-lib
+Copyright: 1996-2024 Free Software Foundation, Inc.
+License: GPL-2+ with Autoconf exception
+
+Files: config.guess config.sub
+Copyright: 1992-2024 Free Software Foundation, Inc.
+License: GPL-3+ with Autoconf exception
+
+Files: install-sh
+Copyright: 1994 X Consortium
+License: X11 and public-domain
+Comment: "FSF changes to this file are in the public domain."
+
+Files: INSTALL po/Makefile.in.in
+Copyright: 1994-2024 Free Software Foundation, Inc.
+           1995-2000 Ulrich Drepper <drepper@gnu.ai.mit.edu>
+License: FSFAP
+
+Files: po/remove-potcdate.sin
+Copyright: 2002 Free Software Foundation, Inc.
+License: FSFAP
+
+Files: po/Rules-quot po/insert-header.sin po/quot.sed po/boldquot.sed
+       po/en@quot.header po/en@boldquot.header
+Copyright: 2001-2017 Free Software Foundation, Inc.
+License: FSF-unlimited
 
 Files: debian/*
 Copyright: 2003 Anthony Fok <foka@debian.org>
            2004-2007 Ming Hua <minghua@rice.edu>
            2004-2007 Osamu Aoki <osamu@debian.org>
            2008-2009 LI Daobing <lidaobing@gmail.com>
-           2012-2014 Tz-Huan Huang <tzhuan@gmail.com>
+           2012-2014, 2026 Tz-Huan Huang <tzhuan@gmail.com>
            2014-2018 Rolf Leggewie <foss@rolf.leggewie.biz>
 License: GPL-2+
+
+License: GPL-1+
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 1, or (at your option)
+ any later version.
+ .
+ On Debian systems, the complete text of the version 1 of the GNU General
+ Public License can be found in `/usr/share/common-licenses/GPL-1'.
+Comment: A program that does not specify a version number of the GNU
+ General Public License may be used under any version ever published
+ (GPL section 9).
 
 License: GPL-2+
  This program is free software; you can redistribute it and/or modify
@@ -73,3 +269,401 @@ License: GPL-2+
  .
  On Debian systems, the complete text of the version 2 of GNU General Public
  License can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-3+
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 3 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ On Debian systems, the complete text of the version 3 of GNU General Public
+ License can be found in `/usr/share/common-licenses/GPL-3'.
+
+License: EDRDG
+ The following is the text of tables/ja/kanjidic_licence.html, the
+ EDRDG General Dictionary Licence Statement (2004):
+ .
+ ELECTRONIC DICTIONARY RESEARCH AND DEVELOPMENT GROUP - MONASH UNIVERSITY
+ .
+ MONASH UNIVERSITY
+ .
+ SCHOOL OF COMPUTER SCIENCE AND SOFTWARE ENGINEERING
+ .
+ ELECTRONIC DICTIONARY RESEARCH AND DEVELOPMENT GROUP
+ .
+ GENERAL DICTIONARY LICENCE STATEMENT
+ .
+ Copyright (C) 2004 The Electronic Dictionary Research and Development
+ Group, Monash University.
+ .
+ 1. Introduction
+ .
+ In March 2000, James William Breen assigned ownership of the copyright
+ of the dictionary files assembled, coordinated and edited by him to the
+ The Electronic Dictionary Research and Development Group at Monash
+ University (hereafter "the Group"), on the understanding that the Group
+ will foster the development of the dictionary files, and will utilize
+ all monies received for use of the files for the further development of
+ the files, and for research into computer lexicography and electronic
+ dictionaries.
+ .
+ This document outlines the licence arrangement put in place by The Group
+ for usage of the files. It replaces all previous copyright and licence
+ statements applying to the files.
+ .
+ 2. Application
+ .
+ This licence statement and copyright notice applies to the following
+ dictionary files, the associated documentation files, and any data files
+ which are derived from them.
+ .
+ JMDICT - Japanese-Multilingual Dictionary File - the Japanese and
+ English components (the German, French and Russian translational
+ equivalents are covered by separate copyright held by the compilers of
+ that material.)
+ .
+ EDICT - Japanese-English Electronic DICTionary File
+ .
+ ENAMDICT - Japanese Names File
+ .
+ COMPDIC - Japanese-English Computing and Telecommunications Terminology
+ File
+ .
+ KANJIDIC2 - File of Information about the Kanji in JIS X 0208, JIS X
+ 0212 and JIS X 0213 in XML format.
+ .
+ KANJIDIC - File of Information about the 6,355 Kanji in the JIS X 0208
+ Standard (special conditions apply)
+ .
+ KANJD212 - File of Information about the 5,801 Supplementary Kanji in
+ the JIS X 0212 Standard
+ .
+ EDICT-R - romanized version of the EDICT file. (NB: this file has been
+ withdrawn from circulation, and all sites carrying it are requested to
+ remove their copies.)
+ .
+ Copyright over the documents covered by this statement is held by James
+ William BREEN and The Electronic Dictionary Research and Development
+ Group at Monash University.
+ .
+ 3. Usage, Copying and Distribution Permission and Restrictions
+ .
+ Any person or organization in possession of a copy of any of the files
+ covered by this statement, whether they have received the copy via free
+ distribution or purchase:
+ .
+ must as part of the receiving of the copy undertake to be bound by all
+ the conditions in this document relating to the distribution or usage of
+ the files.
+ .
+ must undertake not to assert copyright over any portion of the files.
+ .
+ may use the file for personal purposes such as to assist with reading
+ texts, research, translation services, etc.
+ .
+ may supply extracts or small portions of the files to other persons or
+ organizations in the form of written documents, electronic mail, etc.
+ .
+ may make and distribute verbatim copies of these files provided the full
+ documentation of the files and this copyright notice and permission
+ notice are distributed with all copies.
+ .
+ may place copies of these files on WWW, ftp and equivalent servers for
+ subsequent distribution provided the full documentation of the files and
+ this copyright notice and permission notice are also made available on
+ the servers, and are given equivalent notification to potential down-
+ loaders of the files. For WWW distribution, there must be links to
+ either local copies of the documentation and licence files or to the
+ locations of the files at Monash University, and acknowledgement must be
+ made of the source of the files.
+ .
+ may make and distribute extracts or subsets of the files, or files in
+ other formats and codings containing material selected from the files,
+ under the same conditions applying to verbatim copies. Where a subset of
+ a file is being made, either by reducing the number of entries or by
+ reducing the amount of information in entries or both, the nature of the
+ subset must be made clear in documentation accompanying the distribution
+ of the subset.
+ .
+ may make and distribute modified versions of the files, or works derived
+ from the files, under the same conditions applying to verbatim copies.
+ Where a modified version or derived work is being made and distributed,
+ the nature of the modification and derivation must be made clear in
+ documentation accompanying the distribution of the work. (The author of
+ the modified version or derived work is encouraged to make any
+ additional information information available for inclusion in later
+ versions of the file(s).)
+ .
+ must either make every endeavour to ensure that the versions of the
+ files they distribute are the most recent available, or must make the
+ version and date clear and prominent in their documentation, WWW page,
+ etc. and supply information as to where and how the most recent version
+ may be obtained.
+ .
+ may translate elements of the files into other languages, and to make
+ and distribute copies of those translations under the same conditions
+ applying to verbatim copies.
+ .
+ may use these files as part of, or in association with a software
+ package or system. Full acknowledgement of the source of the files must
+ be made both in the promotional material, WWW pages and software
+ documentation, and copies of the documentation of the files and of this
+ licence statement must be included in the distribution. Where the files
+ play a major part in the package, e.g. in the case of the package being
+ a dictionary system based on the files, prominent reference to the
+ source and status of the files must be made on any GUI screens, etc.
+ associated with using the files. In the case of the EDICT, JMdict and
+ KANJIDIC files, the following URLs must be used or quoted:
+ .
+ http://www.csse.monash.edu.au/~jwb/edict.html
+ .
+ http://www.csse.monash.edu.au/~jwb/jmdict.html
+ .
+ http://www.csse.monash.edu.au/~jwb/kanjidic.html
+ .
+ (See this page for a sample of possible acknowledgement text.)
+ .
+ may publish all or part of the files on paper or digital media such as
+ CD-ROM, provided clear and prominent acknowledgement of the source is
+ made in the publication.
+ .
+ Note that in all cases, the addition of material to the files or to
+ extracts from the files does not remove or in any way diminish the
+ Group's copyright over the files.
+ .
+ Note also that there is no restriction placed on commercial use of the
+ files. Where use of the files results in a financial return to the user,
+ it is suggested that the user make a donation to the Group to assist
+ with the continued development of the files.
+ .
+ 4. Warranty and Liability
+ .
+ While every effort has been made to ensure the accuracy of the
+ information in the files, it is possible that errors may still be
+ included. The files are made available without any warranty whatsoever
+ as to their accuracy or suitability for a particular application.
+ .
+ Any individual or organization making use of the files must agree:
+ .
+ to assume all liability for the use or misuse of the files, and must
+ agree not to hold Monash University or the Group liable for any actions
+ or events resulting from use of the files.
+ .
+ to refrain from bringing action or suit or claim against Monash
+ University or the Group on the basis of the use of the files, or any
+ information included in the files.
+ .
+ to indemnify Monash University or the Group in the case of action by a
+ third party on the basis of the use of the files, or any information
+ included in the files.
+ .
+ 5. Copyright
+ .
+ Every effort has been made in the compilation of these files to ensure
+ that the copyright of other compilers of dictionaries and lexicographic
+ material has not been infringed. The Group asserts its intention to
+ rectify immediately any breach of copyright brought to its attention.
+ .
+ Any individual or organization in possession of copies of the files,
+ upon becoming aware that a possible copyright infringement may be
+ present in the files, must undertake to contact the Group immediately
+ with details of the possible infringement.
+ .
+ 6. Prior Permission
+ .
+ All permissions for use of the files granted by James William Breen
+ prior to March 2000 will be honoured and maintained, however the placing
+ of the KANJD212 and EDICTH files under the GNU GPL has been withdrawn as
+ of 25 March 2000.
+ .
+ 7. Special Conditions for the KANJIDIC File
+ .
+ In addition to licensing arrangements described above, the following
+ additional conditions apply to the KANJIDIC file.
+ .
+ The following people have granted permission for material for which they
+ hold copyright to be included in the files, and distributed under the
+ above conditions, while retaining their copyright over that material:
+ .
+ Jack HALPERN: The SKIP codes and Frequency codes in the KANJIDIC file.
+ .
+ With regard to the Frequency codes, Mr Halpern has stated as follows:
+ "The commercial utilization of the frequency numbers is prohibited
+ without written permission from Jack Halpern. Use by individuals and
+ small groups for reference and research purposes is permitted, on
+ condition that acknowledgement of the source and this notice are
+ included."
+ .
+ With regard to the SKIP codes, Mr Halpern draws your attention to the
+ statement he has prepared on the matter.
+ .
+ Christian WITTERN and Koichi YASUOKA: The Pinyin information in the
+ KANJIDIC file.
+ .
+ Urs APP: the Four Corner codes and the Morohashi information in the
+ KANJIDIC file.
+ .
+ Mark SPAHN and Wolfgang HADAMITZKY: the kanji descriptors from their
+ dictionary.
+ .
+ Charles MULLER: the Korean readings.
+ .
+ Joseph DE ROO: the De Roo codes.
+ .
+ 8. Enquiries
+ .
+ All enquiries to:
+ .
+ The Electronic Dictionary Research and Development Group
+ .
+ (Attn: Assoc. Prof. Jim Breen)
+ .
+ School of Computer Science and Software Engineering
+ .
+ Monash University
+ .
+ CLAYTON VIC 3168
+ .
+ AUSTRALIA
+ .
+ (jwb@csse.monash.edu.au)
+
+License: LGPL-2+
+ This program is free software; you can redistribute it and/or
+ modify it under the terms of the GNU Lesser General Public
+ License as published by the Free Software Foundation; either
+ version 2 of the License, or (at your option) any later version.
+ .
+ This library is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ Lesser General Public License for more details.
+ .
+ On Debian systems, the complete text of the version 2.1 of GNU Lesser General
+ Public License can be found in `/usr/share/common-licenses/LGPL-2.1'.
+
+License: GPL-2+ with Libtool exception
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2 of the License, or
+ (at your option) any later version.
+ .
+ As a special exception to the GNU General Public License,
+ if you distribute this file as part of a program or library that
+ is built using GNU Libtool, you may include this file under the
+ same distribution terms that you use for the rest of that program.
+ .
+ On Debian systems, the complete text of the version 2 of GNU General
+ Public License can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-2+ with Autoconf exception
+ This program is free software; you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation; either version 2, or (at your option)
+ any later version.
+ .
+ As a special exception to the GNU General Public License, if you
+ distribute this file as part of a program that contains a
+ configuration script generated by Autoconf, you may include it under
+ the same distribution terms that you use for the rest of that program.
+ .
+ On Debian systems, the complete text of the version 2 of GNU General
+ Public License can be found in `/usr/share/common-licenses/GPL-2'.
+
+License: GPL-3+ with Autoconf exception
+ This file is free software; you can redistribute it and/or modify it
+ under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ As a special exception to the GNU General Public License, if you
+ distribute this file as part of a program that contains a
+ configuration script generated by Autoconf, you may include it under
+ the same distribution terms that you use for the rest of that
+ program.  This Exception is an additional permission under section 7
+ of the GNU General Public License, version 3 ("GPLv3").
+ .
+ On Debian systems, the complete text of the version 3 of GNU General
+ Public License can be found in `/usr/share/common-licenses/GPL-3'.
+
+License: FSFUL
+ This configure script is free software; the Free Software Foundation
+ gives unlimited permission to copy, distribute and modify it.
+
+License: FSFULLR
+ This file is free software; the Free Software Foundation
+ gives unlimited permission to copy and/or distribute it,
+ with or without modifications, as long as this notice is preserved.
+
+License: FSFULLRWD
+ This file is free software; the Free Software Foundation
+ gives unlimited permission to copy and/or distribute it,
+ with or without modifications, as long as this notice is preserved.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY, to the extent permitted by law; without
+ even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+ PARTICULAR PURPOSE.
+
+License: FSF-unlimited
+ This file is free software; the Free Software Foundation gives
+ unlimited permission to use, copy, distribute, and modify it.
+
+License: FSFAP
+ Copying and distribution of this file, with or without modification,
+ are permitted in any medium without royalty provided the copyright
+ notice and this notice are preserved.  This file is offered as-is,
+ without any warranty.
+
+License: Expat
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to
+ permit persons to whom the Software is furnished to do so, subject to
+ the following conditions:
+ .
+ The above copyright notice and this permission notice shall be
+ included in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+ OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+ WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+License: X11
+ Permission is hereby granted, free of charge, to any person obtaining
+ a copy of this software and associated documentation files (the
+ "Software"), to deal in the Software without restriction, including
+ without limitation the rights to use, copy, modify, merge, publish,
+ distribute, sublicense, and/or sell copies of the Software, and to
+ permit persons to whom the Software is furnished to do so, subject to
+ the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included
+ in all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+ OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+ IN NO EVENT SHALL THE X CONSORTIUM BE LIABLE FOR ANY CLAIM, DAMAGES OR
+ OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
+ OTHER DEALINGS IN THE SOFTWARE.
+ .
+ Except as contained in this notice, the name of the X Consortium shall
+ not be used in advertising or otherwise to promote the sale, use or
+ other dealings in this Software without prior written authorization
+ from the X Consortium.
+
+License: public-domain
+ FSF changes to this file are in the public domain.

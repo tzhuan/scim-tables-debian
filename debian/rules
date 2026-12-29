@@ -17,3 +17,10 @@ override_dh_auto_configure:
 
 override_dh_makeshlibs:
 	# disable dh_makeshlibs
+
+# KANJIDIC's documentation is EUC-JP; ship it as UTF-8.
+execute_after_dh_installdocs-indep:
+	f=debian/scim-tables-ja/usr/share/doc/scim-tables-ja/kanjidic_doc.html; \
+	iconv -f EUC-JP -t UTF-8 $$f > $$f.new && \
+	sed -i 's/charset=euc-jp/charset=utf-8/' $$f.new && \
+	mv $$f.new $$f
