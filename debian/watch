@@ -1,5 +1,5 @@
 Version: 5
 
-Template: Github
-Owner: scim-im
-Project: scim-tables
+Source: https://api.github.com/repos/scim-im/scim-tables/releases
+Matching-Pattern: https://github.com/scim-im/scim-tables/releases/download/[^/]+/scim-tables-@ANY_VERSION@\.tar\.xz
+Searchmode: plain
